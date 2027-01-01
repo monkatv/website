@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "meta": {
-    "generated_at": "2026-12-21T21:06:12Z",
+    "generated_at": "2027-01-01T12:05:40Z",
     "defaults": {
       "users_limit": 20,
       "commands_limit": 10,
@@ -55,7 +55,7 @@
           "slug": "ComfortableFurtiveWrenCoolStoryBob-Q88N5W86ih0SOKRF",
           "title": "LOL",
           "url": "https://www.twitch.tv/trucklover86/clip/ComfortableFurtiveWrenCoolStoryBob-Q88N5W86ih0SOKRF",
-          "view_count": 331,
+          "view_count": 599,
           "duration_seconds": 15,
           "offset_seconds": 15930,
           "created_at": "2026-12-15T20:24:40Z",
@@ -64,7 +64,7 @@
           "game": "Counter-Strike"
         }
       ],
-      "view_count": 2875,
+      "view_count": 2876,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/e9c137044af4110dd03e_trucklover86_322716850009_1797350314//thumb/thumb0-320x180.jpg",
       "messages": 791,
       "unique_chatters": 114
@@ -82,7 +82,7 @@
         }
       ],
       "clips": [],
-      "view_count": 2596,
+      "view_count": 2598,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/46ee1ed12a00f48b0ee5_trucklover86_322730316249_1797442104//thumb/thumb0-320x180.jpg",
       "messages": 587,
       "unique_chatters": 89
@@ -100,7 +100,7 @@
         }
       ],
       "clips": [],
-      "view_count": 306,
+      "view_count": 308,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/37f1a20de8794edc98f7_trucklover86_322735473753_1797470232//thumb/thumb0-320x180.jpg",
       "messages": 58,
       "unique_chatters": 22
@@ -118,7 +118,7 @@
         }
       ],
       "clips": [],
-      "view_count": 138,
+      "view_count": 141,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/1aec88e761d8655704f9_trucklover86_322735874521_1797471431//thumb/thumb0-320x180.jpg",
       "messages": 18,
       "unique_chatters": 9
@@ -140,7 +140,7 @@
           "slug": "CloudyWimpyPresidentFloof-AtUedyXp-wJprK-h",
           "title": "shelf molly from spawn",
           "url": "https://www.twitch.tv/trucklover86/clip/CloudyWimpyPresidentFloof-AtUedyXp-wJprK-h",
-          "view_count": 55,
+          "view_count": 102,
           "duration_seconds": 9,
           "offset_seconds": 1661,
           "created_at": "2026-12-17T02:10:21Z",
@@ -149,7 +149,7 @@
           "game": "Counter-Strike"
         }
       ],
-      "view_count": 2132,
+      "view_count": 2135,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/55abe3ab52310c675389_trucklover86_322902112091_1797471695//thumb/thumb0-320x180.jpg",
       "messages": 244,
       "unique_chatters": 65
@@ -167,10 +167,10 @@
         }
       ],
       "clips": [],
-      "view_count": 5639,
+      "view_count": 5644,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/7993ae6abc63c51a45c7_trucklover86_322785206618_1797539097//thumb/thumb0-320x180.jpg",
-      "messages": 842,
-      "unique_chatters": 116
+      "messages": 1101,
+      "unique_chatters": 137
     },
     {
       "id": "2962573933",
@@ -185,8 +185,10 @@
         }
       ],
       "clips": [],
-      "view_count": 4080,
-      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/2e80e62c6d3bfd6b7387_trucklover86_322925891163_1797638591//thumb/thumb0-320x180.jpg"
+      "view_count": 4089,
+      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/2e80e62c6d3bfd6b7387_trucklover86_322925891163_1797638591//thumb/thumb0-320x180.jpg",
+      "messages": 533,
+      "unique_chatters": 101
     },
     {
       "id": "2963390068",
@@ -205,7 +207,7 @@
           "slug": "PrettyMagnificentChimpanzeeDBstyle-il_SLhkjWOwX9atC",
           "title": "woo",
           "url": "https://www.twitch.tv/trucklover86/clip/PrettyMagnificentChimpanzeeDBstyle-il_SLhkjWOwX9atC",
-          "view_count": 26,
+          "view_count": 67,
           "duration_seconds": 32,
           "offset_seconds": 1853,
           "created_at": "2026-12-20T18:28:28Z",
@@ -214,8 +216,10 @@
           "game": "Counter-Strike"
         }
       ],
-      "view_count": 2553,
-      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/57f180a7a4265b2fa9d9_trucklover86_322938184795_1797713384//thumb/thumb0-320x180.jpg"
+      "view_count": 2558,
+      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/57f180a7a4265b2fa9d9_trucklover86_322938184795_1797713384//thumb/thumb0-320x180.jpg",
+      "messages": 414,
+      "unique_chatters": 75
     },
     {
       "id": "2964241384",
@@ -234,7 +238,7 @@
           "slug": "DifferentInventiveLampWoofer-dqw5_SjCfl7nm_R3",
           "title": "ouushi",
           "url": "https://www.twitch.tv/trucklover86/clip/DifferentInventiveLampWoofer-dqw5_SjCfl7nm_R3",
-          "view_count": 23,
+          "view_count": 115,
           "duration_seconds": 11,
           "offset_seconds": 3112,
           "created_at": "2026-12-20T19:47:15Z",
@@ -243,8 +247,10 @@
           "game": "Counter-Strike"
         }
       ],
-      "view_count": 1691,
-      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/93fa904e4d9d4db59fb8_trucklover86_322950503899_1797792886//thumb/thumb0-320x180.jpg"
+      "view_count": 1698,
+      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/93fa904e4d9d4db59fb8_trucklover86_322950503899_1797792886//thumb/thumb0-320x180.jpg",
+      "messages": 457,
+      "unique_chatters": 66
     }
   ],
   "games": [
@@ -255,14 +261,14 @@
     }
   ],
   "messages": {
-    "total": 3211,
-    "unique": 2606,
-    "avg_length": 35.7,
-    "bot_total": 282,
+    "total": 4874,
+    "unique": 3866,
+    "avg_length": 35.3,
+    "bot_total": 446,
     "bots": [
       {
         "name": "Nightbot",
-        "count": 282
+        "count": 446
       },
       {
         "name": "Moobot",
@@ -288,37 +294,42 @@
     5,
     293,
     359,
-    446,
-    406,
-    417,
-    371,
-    47,
-    127,
-    64,
-    238,
-    169,
+    459,
+    632,
+    714,
+    593,
+    329,
     180,
+    220,
+    407,
+    288,
+    306,
     89
   ],
   "users": [
     {
       "username": "MrPnut0",
-      "count": 177,
+      "count": 248,
       "color": "#5E97BA"
     },
     {
-      "username": "Nari____________",
-      "count": 140,
-      "color": "#1F4FA1"
+      "username": "ScruffThePup",
+      "count": 242,
+      "color": "#1E90FF"
     },
     {
       "username": "SmellMyBert",
-      "count": 125,
+      "count": 209,
       "color": "#FFFFFF"
     },
     {
+      "username": "Nari____________",
+      "count": 158,
+      "color": "#1F4FA1"
+    },
+    {
       "username": "CoachMaryy",
-      "count": 114,
+      "count": 130,
       "color": "#0000FF"
     },
     {
@@ -327,9 +338,29 @@
       "color": "#8A2BE2"
     },
     {
-      "username": "ScruffThePup",
-      "count": 87,
-      "color": "#1E90FF"
+      "username": "k3nyonnn",
+      "count": 97,
+      "color": "#B22222"
+    },
+    {
+      "username": "rockxout66",
+      "count": 95,
+      "color": "#008000"
+    },
+    {
+      "username": "MuzicCS",
+      "count": 90,
+      "color": "#FFFFFF"
+    },
+    {
+      "username": "timmyyyycs",
+      "count": 90,
+      "color": "#FF69B4"
+    },
+    {
+      "username": "freebarrystantongbp",
+      "count": 83,
+      "color": "#D2691E"
     },
     {
       "username": "KroovyGG",
@@ -337,14 +368,19 @@
       "color": "#8A2BE2"
     },
     {
-      "username": "k3nyonnn",
+      "username": "33amin",
       "count": 71,
-      "color": "#B22222"
+      "color": ""
     },
     {
-      "username": "rockxout66",
-      "count": 68,
-      "color": "#008000"
+      "username": "barnumbirr",
+      "count": 66,
+      "color": "#FF4500"
+    },
+    {
+      "username": "Tento",
+      "count": 60,
+      "color": "#00FF7F"
     },
     {
       "username": "mrbongrip1",
@@ -352,54 +388,64 @@
       "color": ""
     },
     {
-      "username": "freebarrystantongbp",
-      "count": 58,
-      "color": "#D2691E"
-    },
-    {
-      "username": "Tento",
-      "count": 54,
-      "color": "#00FF7F"
-    },
-    {
-      "username": "B3rZvrK",
-      "count": 46,
-      "color": "#FF0000"
-    },
-    {
-      "username": "barnumbirr",
-      "count": 46,
-      "color": "#FF4500"
-    },
-    {
-      "username": "xCturn",
-      "count": 44,
-      "color": "#008000"
-    },
-    {
       "username": "MrPedersen_",
-      "count": 43,
+      "count": 56,
       "color": "#1E90FF"
     },
     {
-      "username": "timmyyyycs",
-      "count": 42,
-      "color": "#FF69B4"
+      "username": "Tuntalunta_",
+      "count": 56,
+      "color": "#FF6C00"
     },
     {
-      "username": "2tmk",
-      "count": 37,
-      "color": "#0000FF"
-    },
-    {
-      "username": "ptr_tv ",
-      "count": 33,
+      "username": "B3rZvrK",
+      "count": 55,
       "color": "#FF0000"
     },
     {
-      "username": "shamshoon_",
-      "count": 32,
+      "username": "2tmk",
+      "count": 53,
+      "color": "#0000FF"
+    },
+    {
+      "username": "xCturn",
+      "count": 52,
       "color": "#008000"
+    },
+    {
+      "username": "shamshoon_",
+      "count": 40,
+      "color": "#008000"
+    },
+    {
+      "username": "ptr_tv ",
+      "count": 38,
+      "color": "#FF0000"
+    },
+    {
+      "username": "emiloel",
+      "count": 37,
+      "color": "#1E90FF"
+    },
+    {
+      "username": "i_lost_to_loba_kraygsmm",
+      "count": 37,
+      "color": "#9ACD32"
+    },
+    {
+      "username": "Cwasi",
+      "count": 35,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "idlewiiild",
+      "count": 32,
+      "color": "#00FF7F"
+    },
+    {
+      "username": "trucklover86",
+      "count": 32,
+      "color": "#FFFFFF"
     },
     {
       "username": "100zerocs",
@@ -407,29 +453,64 @@
       "color": "#1E90FF"
     },
     {
-      "username": "i_lost_to_loba_kraygsmm",
-      "count": 27,
-      "color": "#9ACD32"
-    },
-    {
-      "username": "Cwasi",
-      "count": 25,
-      "color": "#8A2BE2"
-    },
-    {
-      "username": "TrentA_cs",
-      "count": 25,
-      "color": "#F5D3A0"
-    },
-    {
-      "username": "Sanityyof",
-      "count": 24,
+      "username": "BeerMeJesuss",
+      "count": 29,
       "color": "#DAA520"
     },
     {
+      "username": "Sanityyof",
+      "count": 28,
+      "color": "#DAA520"
+    },
+    {
+      "username": "paxt0nz",
+      "count": 28,
+      "color": "#FF0000"
+    },
+    {
+      "username": "KlimsLOL",
+      "count": 26,
+      "color": "#FF0000"
+    },
+    {
       "username": "NAIToz_",
-      "count": 23,
+      "count": 26,
       "color": "#D6F957"
+    },
+    {
+      "username": "TrentA_cs",
+      "count": 26,
+      "color": "#F5D3A0"
+    },
+    {
+      "username": "alterrr",
+      "count": 26,
+      "color": "#FFFFFF"
+    },
+    {
+      "username": "create0122",
+      "count": 26,
+      "color": "#1E90FF"
+    },
+    {
+      "username": "mrpickelDinkel",
+      "count": 26,
+      "color": ""
+    },
+    {
+      "username": "DailyRising",
+      "count": 24,
+      "color": "#8E00FF"
+    },
+    {
+      "username": "tommdawg",
+      "count": 24,
+      "color": "#6CB4F0"
+    },
+    {
+      "username": "Joeman1224",
+      "count": 23,
+      "color": "#950F77"
     },
     {
       "username": "MusabCS",
@@ -442,9 +523,14 @@
       "color": "#1E90FF"
     },
     {
-      "username": "tommdawg",
+      "username": "goldenlogic23",
       "count": 22,
-      "color": "#6CB4F0"
+      "color": "#FF69B4"
+    },
+    {
+      "username": "niicedreams",
+      "count": 22,
+      "color": "#FF7F50"
     },
     {
       "username": "AxedCS",
@@ -452,9 +538,14 @@
       "color": "#FFFFFF"
     },
     {
-      "username": "emiloel",
+      "username": "JACKH0FF",
       "count": 21,
-      "color": "#1E90FF"
+      "color": "#DAA520"
+    },
+    {
+      "username": "aesthet1c666",
+      "count": 21,
+      "color": ""
     },
     {
       "username": "nex1official",
@@ -462,9 +553,14 @@
       "color": "#FFF200"
     },
     {
-      "username": "JACKH0FF",
+      "username": "Unkn0wn_csgo",
+      "count": 20,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "Im_Raavi",
       "count": 19,
-      "color": "#DAA520"
+      "color": "#1E90FF"
     },
     {
       "username": "floobergoop",
@@ -472,34 +568,24 @@
       "color": "#00FF7F"
     },
     {
-      "username": "idlewiiild",
-      "count": 19,
-      "color": "#00FF7F"
+      "username": "kiwi_01457",
+      "count": 18,
+      "color": ""
     },
     {
-      "username": "BeerMeJesuss",
+      "username": "noxx10us",
       "count": 18,
-      "color": "#DAA520"
+      "color": "#FF4500"
     },
     {
-      "username": "Im_Raavi",
-      "count": 18,
-      "color": "#1E90FF"
+      "username": "HDTempo",
+      "count": 17,
+      "color": "#0000FF"
     },
     {
-      "username": "Tuntalunta_",
-      "count": 18,
-      "color": "#FF6C00"
-    },
-    {
-      "username": "Unkn0wn_csgo",
-      "count": 18,
+      "username": "Quintuscs2",
+      "count": 17,
       "color": "#8A2BE2"
-    },
-    {
-      "username": "trucklover86",
-      "count": 18,
-      "color": "#FFFFFF"
     },
     {
       "username": "cjontwitchhh",
@@ -507,29 +593,54 @@
       "color": "#FF69B4"
     },
     {
-      "username": "niicedreams",
+      "username": "iamTippable",
       "count": 17,
-      "color": "#FF7F50"
+      "color": "#0000FF"
     },
     {
-      "username": "paxt0nz",
-      "count": 17,
-      "color": "#FF0000"
+      "username": "Beefstick__",
+      "count": 16,
+      "color": "#B8D0B8"
     },
     {
-      "username": "FWONLINES",
+      "username": "fakestereo",
+      "count": 16,
+      "color": "#C0C0C0"
+    },
+    {
+      "username": "FWAfter2AM",
       "count": 15,
       "color": "#FFFFFF"
     },
     {
-      "username": "kiwi_01457",
-      "count": 15,
+      "username": "cheapdisplay",
+      "count": 14,
+      "color": "#D2691E"
+    },
+    {
+      "username": "jaydezcs",
+      "count": 14,
       "color": ""
     },
     {
-      "username": "Beefstick__",
+      "username": "man327cs",
+      "count": 14,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "0hellocat",
       "count": 13,
-      "color": "#B8D0B8"
+      "color": "#00FF7F"
+    },
+    {
+      "username": "Cashamus12",
+      "count": 13,
+      "color": "#00FF7F"
+    },
+    {
+      "username": "amtheas",
+      "count": 13,
+      "color": "#8A2BE2"
     },
     {
       "username": "meadxr_",
@@ -537,7 +648,7 @@
       "color": "#3E8435"
     },
     {
-      "username": "mrpickelDinkel",
+      "username": "misfit_mason",
       "count": 13,
       "color": ""
     },
@@ -552,11 +663,6 @@
       "color": "#FFFFFF"
     },
     {
-      "username": "HDTempo",
-      "count": 12,
-      "color": "#0000FF"
-    },
-    {
       "username": "JoJoDJ",
       "count": 12,
       "color": "#0000FF"
@@ -567,9 +673,14 @@
       "color": "#0000FF"
     },
     {
-      "username": "amtheas",
+      "username": "steelo_mf",
       "count": 12,
-      "color": "#8A2BE2"
+      "color": "#FF00E2"
+    },
+    {
+      "username": "BuschyBear",
+      "count": 11,
+      "color": ""
     },
     {
       "username": "GeoffGyllenhaal",
@@ -582,24 +693,14 @@
       "color": "#5F9EA0"
     },
     {
-      "username": "Quintuscs2",
+      "username": "Tawski",
       "count": 11,
       "color": "#8A2BE2"
     },
     {
-      "username": "cheapdisplay",
+      "username": "sweetkory",
       "count": 11,
-      "color": "#D2691E"
-    },
-    {
-      "username": "jaydezcs",
-      "count": 11,
-      "color": ""
-    },
-    {
-      "username": "noxx10us",
-      "count": 11,
-      "color": "#FF4500"
+      "color": "#2E8B57"
     },
     {
       "username": "tricky_Nickys_blicky",
@@ -607,34 +708,19 @@
       "color": "#1E90FF"
     },
     {
-      "username": "0hellocat",
-      "count": 10,
-      "color": "#00FF7F"
-    },
-    {
-      "username": "BuschyBear",
-      "count": 10,
-      "color": ""
-    },
-    {
       "username": "C0BRAFPS",
       "count": 10,
       "color": "#00FFFF"
     },
     {
-      "username": "Cashamus12",
+      "username": "benderik22",
       "count": 10,
-      "color": "#00FF7F"
+      "color": "#8A2BE2"
     },
     {
-      "username": "alterrr",
+      "username": "griffa4x",
       "count": 10,
-      "color": "#FFFFFF"
-    },
-    {
-      "username": "fakestereo",
-      "count": 10,
-      "color": "#C0C0C0"
+      "color": "#FF4500"
     },
     {
       "username": "spicybridg",
@@ -647,9 +733,59 @@
       "color": ""
     },
     {
+      "username": "14KGold",
+      "count": 9,
+      "color": "#3212CA"
+    },
+    {
+      "username": "CyzJay",
+      "count": 9,
+      "color": "#24FF00"
+    },
+    {
+      "username": "MilesMitch12",
+      "count": 9,
+      "color": "#DAA520"
+    },
+    {
+      "username": "StreamElements",
+      "count": 9,
+      "color": "#5B99FF"
+    },
+    {
+      "username": "The_NativeCS",
+      "count": 9,
+      "color": "#00FF7F"
+    },
+    {
+      "username": "The_k1ng_of_nerds",
+      "count": 9,
+      "color": "#0000FF"
+    },
+    {
+      "username": "iBayouu",
+      "count": 9,
+      "color": "#008000"
+    },
+    {
+      "username": "myguygmoney",
+      "count": 9,
+      "color": "#74FF00"
+    },
+    {
+      "username": "therealwzt",
+      "count": 9,
+      "color": ""
+    },
+    {
       "username": "xSoarinn",
       "count": 9,
       "color": "#5F9EA0"
+    },
+    {
+      "username": "Adverrs",
+      "count": 8,
+      "color": "#FF0000"
     },
     {
       "username": "ImGlide_",
@@ -657,14 +793,14 @@
       "color": ""
     },
     {
-      "username": "Joeman1224",
-      "count": 8,
-      "color": "#950F77"
-    },
-    {
       "username": "SuigenMonster",
       "count": 8,
       "color": ""
+    },
+    {
+      "username": "botbaker",
+      "count": 8,
+      "color": "#9ACD32"
     },
     {
       "username": "brantaps",
@@ -672,24 +808,19 @@
       "color": "#0000FF"
     },
     {
-      "username": "griffa4x",
+      "username": "dovah_cs",
       "count": 8,
-      "color": "#FF4500"
+      "color": "#1E90FF"
     },
     {
-      "username": "iBayouu",
+      "username": "humbled_rs",
       "count": 8,
-      "color": "#008000"
+      "color": "#FF0000"
     },
     {
-      "username": "man327cs",
+      "username": "k7ylp",
       "count": 8,
-      "color": "#8A2BE2"
-    },
-    {
-      "username": "myguygmoney",
-      "count": 8,
-      "color": "#74FF00"
+      "color": ""
     },
     {
       "username": "nilreM4",
@@ -702,9 +833,24 @@
       "color": "#1E90FF"
     },
     {
+      "username": "Dawg131",
+      "count": 7,
+      "color": "#9ACD32"
+    },
+    {
       "username": "Dwarlyn",
       "count": 7,
       "color": ""
+    },
+    {
+      "username": "JASONR",
+      "count": 7,
+      "color": "#DAA520"
+    },
+    {
+      "username": "NaiNaMor",
+      "count": 7,
+      "color": "#1E90FF"
     },
     {
       "username": "Steammm",
@@ -717,14 +863,34 @@
       "color": "#62B2FB"
     },
     {
-      "username": "humbled_rs",
+      "username": "Zurf3R__",
       "count": 7,
-      "color": "#FF0000"
+      "color": "#7B5FED"
+    },
+    {
+      "username": "cookiedoughaddict",
+      "count": 7,
+      "color": "#FF69B4"
+    },
+    {
+      "username": "currsedd",
+      "count": 7,
+      "color": "#0000FF"
+    },
+    {
+      "username": "datguymarcel2320",
+      "count": 7,
+      "color": "#0000FF"
     },
     {
       "username": "kevzrk",
       "count": 7,
       "color": "#FF7F50"
+    },
+    {
+      "username": "remmyzx",
+      "count": 7,
+      "color": "#FF0000"
     },
     {
       "username": "ryannmannn",
@@ -742,9 +908,19 @@
       "color": "#1EFFB6"
     },
     {
-      "username": "KlimsLOL",
+      "username": "Dabbehhh",
       "count": 6,
-      "color": "#FF0000"
+      "color": ""
+    },
+    {
+      "username": "ERSAN",
+      "count": 6,
+      "color": "#610018"
+    },
+    {
+      "username": "MrShad0WWW",
+      "count": 6,
+      "color": "#FF69B4"
     },
     {
       "username": "Olgan420",
@@ -757,24 +933,9 @@
       "color": "#9016FF"
     },
     {
-      "username": "StreamElements",
+      "username": "beeeenlly",
       "count": 6,
-      "color": "#5B99FF"
-    },
-    {
-      "username": "Zurf3R__",
-      "count": 6,
-      "color": "#7B5FED"
-    },
-    {
-      "username": "benderik22",
-      "count": 6,
-      "color": "#8A2BE2"
-    },
-    {
-      "username": "dovah_cs",
-      "count": 6,
-      "color": "#1E90FF"
+      "color": "#350090"
     },
     {
       "username": "ernie242",
@@ -782,19 +943,24 @@
       "color": "#5F9EA0"
     },
     {
-      "username": "k7ylp",
+      "username": "monsterkilldemo",
       "count": 6,
-      "color": ""
+      "color": "#B493FF"
     },
     {
-      "username": "remmyzx",
+      "username": "spartanpower1",
       "count": 6,
-      "color": "#FF0000"
+      "color": ""
     },
     {
       "username": "trevdeeley",
       "count": 6,
       "color": ""
+    },
+    {
+      "username": "yachtfps",
+      "count": 6,
+      "color": "#FF69B4"
     },
     {
       "username": "zephbills",
@@ -812,6 +978,21 @@
       "color": "#00FF7F"
     },
     {
+      "username": "Bjerke98",
+      "count": 5,
+      "color": "#1E90FF"
+    },
+    {
+      "username": "FACEITSync",
+      "count": 5,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "HypeR_1WNL",
+      "count": 5,
+      "color": "#B22222"
+    },
+    {
       "username": "JeredNotJared",
       "count": 5,
       "color": "#FF0000"
@@ -825,11 +1006,6 @@
       "username": "MastaSplittah",
       "count": 5,
       "color": "#9ACD32"
-    },
-    {
-      "username": "MrShad0WWW",
-      "count": 5,
-      "color": "#FF69B4"
     },
     {
       "username": "Nbandito",
@@ -857,9 +1033,19 @@
       "color": "#FF0000"
     },
     {
+      "username": "forever0_tv",
+      "count": 5,
+      "color": "#FF0000"
+    },
+    {
       "username": "hawksss88",
       "count": 5,
       "color": "#0000FF"
+    },
+    {
+      "username": "hyza",
+      "count": 5,
+      "color": "#FFFFFF"
     },
     {
       "username": "iJayM",
@@ -882,9 +1068,24 @@
       "color": "#1E90FF"
     },
     {
+      "username": "sorryiamanewviewer",
+      "count": 5,
+      "color": "#1E90FF"
+    },
+    {
       "username": "spenciebobencie",
       "count": 5,
       "color": "#FFFFFF"
+    },
+    {
+      "username": "sponioi",
+      "count": 5,
+      "color": ""
+    },
+    {
+      "username": "supertask_",
+      "count": 5,
+      "color": "#32B0D5"
     },
     {
       "username": "tennisguy24",
@@ -897,9 +1098,14 @@
       "color": "#00FF00"
     },
     {
-      "username": "CyzJay",
+      "username": "Brom0__",
       "count": 4,
-      "color": "#24FF00"
+      "color": "#D0D393"
+    },
+    {
+      "username": "Clerkin_",
+      "count": 4,
+      "color": "#F652D2"
     },
     {
       "username": "K4reemCS",
@@ -907,9 +1113,29 @@
       "color": "#0000FF"
     },
     {
+      "username": "Kijuu18",
+      "count": 4,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "Korniee_tm",
+      "count": 4,
+      "color": ""
+    },
+    {
       "username": "LordOfLuckk",
       "count": 4,
       "color": "#2E8B57"
+    },
+    {
+      "username": "Nephrew",
+      "count": 4,
+      "color": "#6B4D00"
+    },
+    {
+      "username": "Qwelko",
+      "count": 4,
+      "color": "#FF0000"
     },
     {
       "username": "Sa5ukeCS",
@@ -917,14 +1143,29 @@
       "color": "#FF0000"
     },
     {
-      "username": "cookiedoughaddict",
+      "username": "ShawDad88",
       "count": 4,
-      "color": "#FF69B4"
+      "color": "#0000FF"
+    },
+    {
+      "username": "UnHoIyRed",
+      "count": 4,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "crazedfps_",
+      "count": 4,
+      "color": "#0000FF"
     },
     {
       "username": "daem1an",
       "count": 4,
       "color": "#B22222"
+    },
+    {
+      "username": "dziadu14",
+      "count": 4,
+      "color": "#FF0000"
     },
     {
       "username": "gnaarles",
@@ -937,14 +1178,24 @@
       "color": "#1E90FF"
     },
     {
+      "username": "little_fancy",
+      "count": 4,
+      "color": "#CC0000"
+    },
+    {
       "username": "lrneutralwatcher",
       "count": 4,
       "color": "#9ACD32"
     },
     {
-      "username": "monsterkilldemo",
+      "username": "o7Delta",
       "count": 4,
-      "color": "#B493FF"
+      "color": "#0000FF"
+    },
+    {
+      "username": "rand__ri",
+      "count": 4,
+      "color": "#1E90FF"
     },
     {
       "username": "sleeeeppyyyy",
@@ -952,9 +1203,9 @@
       "color": "#00E1FF"
     },
     {
-      "username": "yachtfps",
+      "username": "steve_lakeman",
       "count": 4,
-      "color": "#FF69B4"
+      "color": "#408540"
     },
     {
       "username": "13jolle37",
@@ -962,24 +1213,24 @@
       "color": "#8A2BE2"
     },
     {
-      "username": "Bjerke98",
-      "count": 3,
-      "color": "#1E90FF"
-    },
-    {
       "username": "BlueGemEnjoyer",
       "count": 3,
       "color": "#8A2BE2"
     },
     {
-      "username": "Brom0__",
-      "count": 3,
-      "color": "#D0D393"
-    },
-    {
       "username": "GRiMS2K",
       "count": 3,
       "color": "#FF0000"
+    },
+    {
+      "username": "ItsThePharaoh",
+      "count": 3,
+      "color": "#EFBF0F"
+    },
+    {
+      "username": "Jonzom",
+      "count": 3,
+      "color": ""
     },
     {
       "username": "Laevv__",
@@ -997,6 +1248,11 @@
       "color": "#008000"
     },
     {
+      "username": "SenSly_",
+      "count": 3,
+      "color": "#6800CA"
+    },
+    {
       "username": "StumpfyStumpf",
       "count": 3,
       "color": ""
@@ -1005,6 +1261,26 @@
       "username": "ayaz000r",
       "count": 3,
       "color": ""
+    },
+    {
+      "username": "ayyJacco",
+      "count": 3,
+      "color": "#00FF7F"
+    },
+    {
+      "username": "bNastyy_",
+      "count": 3,
+      "color": "#FF0000"
+    },
+    {
+      "username": "bep_bep_beep",
+      "count": 3,
+      "color": "#00FF7F"
+    },
+    {
+      "username": "bunnislayer33",
+      "count": 3,
+      "color": "#FFFFFF"
     },
     {
       "username": "catlvoer",
@@ -1022,9 +1298,24 @@
       "color": "#DAA520"
     },
     {
-      "username": "hittheroadduuuuude",
+      "username": "degajack",
       "count": 3,
-      "color": "#FFFFFF"
+      "color": ""
+    },
+    {
+      "username": "donkuwu1",
+      "count": 3,
+      "color": ""
+    },
+    {
+      "username": "duck617",
+      "count": 3,
+      "color": ""
+    },
+    {
+      "username": "greedygeo",
+      "count": 3,
+      "color": "#008000"
     },
     {
       "username": "iTsTurTleCS",
@@ -1032,9 +1323,29 @@
       "color": "#FFFFFF"
     },
     {
+      "username": "its_Prs",
+      "count": 3,
+      "color": "#9ACD32"
+    },
+    {
       "username": "iuliansacuiu",
       "count": 3,
       "color": ""
+    },
+    {
+      "username": "j1016r",
+      "count": 3,
+      "color": "#008000"
+    },
+    {
+      "username": "jeenyus135",
+      "count": 3,
+      "color": ""
+    },
+    {
+      "username": "leozeeraaa3",
+      "count": 3,
+      "color": "#FF0000"
     },
     {
       "username": "mReedHQ",
@@ -1057,19 +1368,9 @@
       "color": "#9ACD32"
     },
     {
-      "username": "overpeakazoid",
-      "count": 3,
-      "color": "#FF69B4"
-    },
-    {
       "username": "quallins",
       "count": 3,
       "color": ""
-    },
-    {
-      "username": "rand__ri",
-      "count": 3,
-      "color": "#1E90FF"
     },
     {
       "username": "redcardcsgo",
@@ -1087,29 +1388,14 @@
       "color": "#00FF7F"
     },
     {
-      "username": "sponioi",
-      "count": 3,
-      "color": ""
-    },
-    {
       "username": "staziko",
       "count": 3,
       "color": "#E32B2B"
     },
     {
-      "username": "steelo_mf",
+      "username": "terryfoxsrightleg",
       "count": 3,
-      "color": "#FF00E2"
-    },
-    {
-      "username": "steve_lakeman",
-      "count": 3,
-      "color": "#408540"
-    },
-    {
-      "username": "therealwzt",
-      "count": 3,
-      "color": ""
+      "color": "#FF69B4"
     },
     {
       "username": "uhhitsmikey",
@@ -1120,6 +1406,16 @@
       "username": "vitalrogue",
       "count": 3,
       "color": "#D2691E"
+    },
+    {
+      "username": "xNinjaTurtle23",
+      "count": 3,
+      "color": "#1E90FF"
+    },
+    {
+      "username": "xdevi99",
+      "count": 3,
+      "color": "#1E90FF"
     },
     {
       "username": "zawwlee",
@@ -1152,14 +1448,19 @@
       "color": "#FF0000"
     },
     {
+      "username": "EchoAscent",
+      "count": 2,
+      "color": "#FF004D"
+    },
+    {
+      "username": "Ev1L_bOOgER_",
+      "count": 2,
+      "color": "#00FF7F"
+    },
+    {
       "username": "Forteces",
       "count": 2,
       "color": "#0000FF"
-    },
-    {
-      "username": "HypeR_1WNL",
-      "count": 2,
-      "color": "#B22222"
     },
     {
       "username": "JHayyzzee",
@@ -1172,14 +1473,14 @@
       "color": "#30D0C4"
     },
     {
-      "username": "Kijuu18",
+      "username": "JozeRiezaL",
       "count": 2,
-      "color": "#8A2BE2"
+      "color": "#008000"
     },
     {
-      "username": "MilesMitch12",
+      "username": "Moosepiss1",
       "count": 2,
-      "color": "#DAA520"
+      "color": "#8A2BE2"
     },
     {
       "username": "MuddyAU_",
@@ -1202,6 +1503,11 @@
       "color": "#2E8B57"
     },
     {
+      "username": "Pol0",
+      "count": 2,
+      "color": "#1EFF4E"
+    },
+    {
       "username": "RambyyBambyy",
       "count": 2,
       "color": ""
@@ -1217,14 +1523,14 @@
       "color": "#0000FF"
     },
     {
+      "username": "SkiddyTJM",
+      "count": 2,
+      "color": "#438BF7"
+    },
+    {
       "username": "Teh_rake",
       "count": 2,
       "color": ""
-    },
-    {
-      "username": "The_NativeCS",
-      "count": 2,
-      "color": "#00FF7F"
     },
     {
       "username": "Treaux_",
@@ -1232,14 +1538,39 @@
       "color": "#FF69B4"
     },
     {
-      "username": "UnHoIyRed",
+      "username": "Yatshee",
+      "count": 2,
+      "color": "#00FF7F"
+    },
+    {
+      "username": "YungReplayys",
       "count": 2,
       "color": "#8A2BE2"
+    },
+    {
+      "username": "aftermxth",
+      "count": 2,
+      "color": "#008000"
     },
     {
       "username": "airjordan420",
       "count": 2,
       "color": "#1E90FF"
+    },
+    {
+      "username": "airyiwnl",
+      "count": 2,
+      "color": ""
+    },
+    {
+      "username": "albaniqn",
+      "count": 2,
+      "color": "#19FF00"
+    },
+    {
+      "username": "aranyak0",
+      "count": 2,
+      "color": "#2E8B57"
     },
     {
       "username": "artemxsy",
@@ -1257,7 +1588,22 @@
       "color": "#00FF7F"
     },
     {
+      "username": "cap__jay",
+      "count": 2,
+      "color": "#FF0D8E"
+    },
+    {
       "username": "chhhhhh_456",
+      "count": 2,
+      "color": ""
+    },
+    {
+      "username": "deraredss",
+      "count": 2,
+      "color": "#0000FF"
+    },
+    {
+      "username": "dieselok_",
       "count": 2,
       "color": ""
     },
@@ -1337,6 +1683,11 @@
       "color": "#FF4500"
     },
     {
+      "username": "lostfatboy",
+      "count": 2,
+      "color": "#FF69B4"
+    },
+    {
       "username": "louftho",
       "count": 2,
       "color": ""
@@ -1362,14 +1713,39 @@
       "color": "#1E90FF"
     },
     {
+      "username": "n0xcs1337",
+      "count": 2,
+      "color": "#0000FF"
+    },
+    {
+      "username": "nepzei",
+      "count": 2,
+      "color": "#FF69B4"
+    },
+    {
+      "username": "ninjapigggy",
+      "count": 2,
+      "color": "#FF69B4"
+    },
+    {
       "username": "orienfps",
       "count": 2,
       "color": "#FF69B4"
     },
     {
+      "username": "owionekenoby",
+      "count": 2,
+      "color": ""
+    },
+    {
       "username": "phipo31",
       "count": 2,
       "color": "#FF00FF"
+    },
+    {
+      "username": "polarr67",
+      "count": 2,
+      "color": "#FF0000"
     },
     {
       "username": "robertfinkleberry",
@@ -1382,14 +1758,19 @@
       "color": "#00FFFF"
     },
     {
-      "username": "spartanpower1",
+      "username": "shawreese",
       "count": 2,
-      "color": ""
+      "color": "#FF0000"
     },
     {
       "username": "techn1que",
       "count": 2,
       "color": "#FFFFFF"
+    },
+    {
+      "username": "tenacltys",
+      "count": 2,
+      "color": "#FF69B4"
     },
     {
       "username": "turps69",
@@ -1402,9 +1783,14 @@
       "color": "#FF0000"
     },
     {
-      "username": "xdevi99",
+      "username": "wolfgangvn3",
       "count": 2,
-      "color": "#1E90FF"
+      "color": ""
+    },
+    {
+      "username": "xKimper",
+      "count": 2,
+      "color": "#8A2BE2"
     },
     {
       "username": "yayatour3",
@@ -1412,9 +1798,19 @@
       "color": "#DAA520"
     },
     {
+      "username": "young_pub",
+      "count": 2,
+      "color": "#FF0000"
+    },
+    {
       "username": "zakeri101",
       "count": 2,
       "color": ""
+    },
+    {
+      "username": "zxchcs2",
+      "count": 2,
+      "color": "#FF0000"
     },
     {
       "username": "迦慶",
@@ -1423,6 +1819,11 @@
     },
     {
       "username": "111frisk",
+      "count": 1,
+      "color": "#FFFFFF"
+    },
+    {
+      "username": "187_",
       "count": 1,
       "color": "#FFFFFF"
     },
@@ -1437,6 +1838,11 @@
       "color": "#0000FF"
     },
     {
+      "username": "1bullshark",
+      "count": 1,
+      "color": "#1785A5"
+    },
+    {
       "username": "4LpH4o2",
       "count": 1,
       "color": "#FF0000"
@@ -1447,14 +1853,14 @@
       "color": "#FF69B4"
     },
     {
-      "username": "Adverrs",
-      "count": 1,
-      "color": "#FF0000"
-    },
-    {
       "username": "Aikeleled",
       "count": 1,
       "color": "#1E90FF"
+    },
+    {
+      "username": "AlaNokii",
+      "count": 1,
+      "color": "#3C50FF"
     },
     {
       "username": "ApolloG5S",
@@ -1477,9 +1883,34 @@
       "color": "#FF0000"
     },
     {
+      "username": "BigodeOGamer",
+      "count": 1,
+      "color": "#B22222"
+    },
+    {
+      "username": "Blazzed0m",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
+      "username": "BlikkiBlakk",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
       "username": "Blissken_",
       "count": 1,
       "color": "#000000"
+    },
+    {
+      "username": "BrollyStraight",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
+      "username": "Capital_Murder",
+      "count": 1,
+      "color": "#2E8B57"
     },
     {
       "username": "Chaewon5",
@@ -1500,6 +1931,11 @@
       "username": "Distractify_",
       "count": 1,
       "color": "#350090"
+    },
+    {
+      "username": "ECR825",
+      "count": 1,
+      "color": "#FF0000"
     },
     {
       "username": "EasyyDL",
@@ -1527,9 +1963,24 @@
       "color": ""
     },
     {
+      "username": "IDriveF250",
+      "count": 1,
+      "color": "#00FF7F"
+    },
+    {
+      "username": "ItsMeWannes",
+      "count": 1,
+      "color": "#DAA520"
+    },
+    {
       "username": "Leftrights",
       "count": 1,
       "color": "#FF69B4"
+    },
+    {
+      "username": "Luigi_Men",
+      "count": 1,
+      "color": "#F60A0A"
     },
     {
       "username": "MmowMmow",
@@ -1557,9 +2008,14 @@
       "color": "#005EBD"
     },
     {
-      "username": "Pol0",
+      "username": "PassionHaver",
       "count": 1,
-      "color": "#1EFF4E"
+      "color": "#FF0000"
+    },
+    {
+      "username": "Petri1337",
+      "count": 1,
+      "color": "#000000"
     },
     {
       "username": "Powerxde ",
@@ -1577,14 +2033,29 @@
       "color": "#18ADCF"
     },
     {
+      "username": "RatitousPT",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "SaviiFrost",
+      "count": 1,
+      "color": "#0000FF"
+    },
+    {
       "username": "Shoemakerrr",
       "count": 1,
       "color": ""
     },
     {
-      "username": "SkiddyTJM",
+      "username": "ShuflinFTW",
       "count": 1,
-      "color": "#438BF7"
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "SilentSavior04",
+      "count": 1,
+      "color": "#E7E419"
     },
     {
       "username": "SkyluhTV",
@@ -1607,6 +2078,11 @@
       "color": "#FF69B4"
     },
     {
+      "username": "SultansOffSwing",
+      "count": 1,
+      "color": "#8A2BE2"
+    },
+    {
       "username": "SurfWMD",
       "count": 1,
       "color": "#00FF7F"
@@ -1627,14 +2103,34 @@
       "color": "#FF69B4"
     },
     {
+      "username": "UnkoNetty",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "Vinhellm",
+      "count": 1,
+      "color": "#5F9EA0"
+    },
+    {
       "username": "WavyYousha",
       "count": 1,
       "color": ""
     },
     {
+      "username": "YariQwerty",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
       "username": "YoinkOG",
       "count": 1,
       "color": "#FF0000"
+    },
+    {
+      "username": "ZanoCS",
+      "count": 1,
+      "color": "#00FF7F"
     },
     {
       "username": "agxchino",
@@ -1647,9 +2143,19 @@
       "color": ""
     },
     {
+      "username": "alex1Oiq",
+      "count": 1,
+      "color": ""
+    },
+    {
       "username": "alxzp",
       "count": 1,
       "color": "#00FF7F"
+    },
+    {
+      "username": "angrytoiletseat",
+      "count": 1,
+      "color": "#008000"
     },
     {
       "username": "arabets379",
@@ -1667,6 +2173,16 @@
       "color": "#FF0000"
     },
     {
+      "username": "barflesnorp",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
+      "username": "bb22571",
+      "count": 1,
+      "color": ""
+    },
+    {
       "username": "bealuiskingaa",
       "count": 1,
       "color": "#8A2BE2"
@@ -1675,6 +2191,21 @@
       "username": "beanplant17",
       "count": 1,
       "color": "#FF0000"
+    },
+    {
+      "username": "beerkayclkk1",
+      "count": 1,
+      "color": "#0000FF"
+    },
+    {
+      "username": "benji_cs2",
+      "count": 1,
+      "color": "#AE18E0"
+    },
+    {
+      "username": "bestfriendforeva",
+      "count": 1,
+      "color": "#DAA520"
     },
     {
       "username": "bezerkerGG",
@@ -1687,14 +2218,24 @@
       "color": "#1E90FF"
     },
     {
-      "username": "botbaker",
+      "username": "buellr",
       "count": 1,
-      "color": "#9ACD32"
+      "color": "#2D19B3"
     },
     {
       "username": "cartersauces",
       "count": 1,
       "color": "#8A2BE2"
+    },
+    {
+      "username": "casgama",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "cdxx____",
+      "count": 1,
+      "color": "#FF69B4"
     },
     {
       "username": "chunkcs",
@@ -1705,16 +2246,6 @@
       "username": "cracksonxox",
       "count": 1,
       "color": "#0000FF"
-    },
-    {
-      "username": "crazedfps_",
-      "count": 1,
-      "color": "#0000FF"
-    },
-    {
-      "username": "create0122",
-      "count": 1,
-      "color": "#1E90FF"
     },
     {
       "username": "curpyx",
@@ -1747,16 +2278,6 @@
       "color": ""
     },
     {
-      "username": "deraredss",
-      "count": 1,
-      "color": "#0000FF"
-    },
-    {
-      "username": "dieselok_",
-      "count": 1,
-      "color": ""
-    },
-    {
       "username": "dilpickle_lucky",
       "count": 1,
       "color": "#FFFFFF"
@@ -1767,9 +2288,49 @@
       "color": "#0000FF"
     },
     {
+      "username": "doggyit",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
       "username": "dood1e0",
       "count": 1,
       "color": "#0000FF"
+    },
+    {
+      "username": "drunk3nn00b",
+      "count": 1,
+      "color": "#008000"
+    },
+    {
+      "username": "dtonplays",
+      "count": 1,
+      "color": "#DAA520"
+    },
+    {
+      "username": "e_vertt",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "eixamelefta",
+      "count": 1,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "elussory",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "emirprofi1",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "ghost1xa",
+      "count": 1,
+      "color": ""
     },
     {
       "username": "gooberaction",
@@ -1832,6 +2393,16 @@
       "color": "#FF69B4"
     },
     {
+      "username": "j4rrett",
+      "count": 1,
+      "color": "#2E8B57"
+    },
+    {
+      "username": "jLawler",
+      "count": 1,
+      "color": "#1E90FF"
+    },
+    {
       "username": "jackliu789",
       "count": 1,
       "color": ""
@@ -1840,6 +2411,11 @@
       "username": "jnb0000",
       "count": 1,
       "color": "#00FF7F"
+    },
+    {
+      "username": "jrfinland",
+      "count": 1,
+      "color": "#323232"
     },
     {
       "username": "kevy_tv",
@@ -1852,6 +2428,11 @@
       "color": ""
     },
     {
+      "username": "knif3z",
+      "count": 1,
+      "color": "#1E90FF"
+    },
+    {
       "username": "konvndrvm",
       "count": 1,
       "color": "#8A2BE2"
@@ -1862,9 +2443,9 @@
       "color": "#22EAAA"
     },
     {
-      "username": "little_fancy",
+      "username": "lViViDl",
       "count": 1,
-      "color": "#CC0000"
+      "color": "#00FF7F"
     },
     {
       "username": "lntegrationbyparts",
@@ -1877,19 +2458,29 @@
       "color": "#F7F7F7"
     },
     {
+      "username": "magefrieren",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
+      "username": "marcofigueiredo27",
+      "count": 1,
+      "color": "#00FF7F"
+    },
+    {
       "username": "marr_3x3",
       "count": 1,
       "color": "#0000FF"
     },
     {
+      "username": "mic494949",
+      "count": 1,
+      "color": "#00FF7F"
+    },
+    {
       "username": "moshiics",
       "count": 1,
       "color": "#1E90FF"
-    },
-    {
-      "username": "ninjapigggy",
-      "count": 1,
-      "color": "#FF69B4"
     },
     {
       "username": "not_lj1",
@@ -1903,6 +2494,11 @@
     },
     {
       "username": "optfinne",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "orel_abu_",
       "count": 1,
       "color": ""
     },
@@ -1922,6 +2518,11 @@
       "color": "#FF9100"
     },
     {
+      "username": "p0se1den",
+      "count": 1,
+      "color": "#00FF7F"
+    },
+    {
       "username": "paularmo",
       "count": 1,
       "color": "#00FF7F"
@@ -1932,14 +2533,34 @@
       "color": "#2E8B57"
     },
     {
+      "username": "primalzcs",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
+      "username": "realteslac",
+      "count": 1,
+      "color": "#00FF7F"
+    },
+    {
       "username": "rewindcs7",
       "count": 1,
       "color": ""
     },
     {
+      "username": "romanruinz",
+      "count": 1,
+      "color": "#8A2BE2"
+    },
+    {
       "username": "savcs2",
       "count": 1,
       "color": "#007DF7"
+    },
+    {
+      "username": "sc0n",
+      "count": 1,
+      "color": "#FF0000"
     },
     {
       "username": "schuman973",
@@ -1948,6 +2569,16 @@
     },
     {
       "username": "seb46x",
+      "count": 1,
+      "color": "#FF0000"
+    },
+    {
+      "username": "shahzuu",
+      "count": 1,
+      "color": "#DAA520"
+    },
+    {
+      "username": "skurren_",
       "count": 1,
       "color": "#FF0000"
     },
@@ -1982,6 +2613,16 @@
       "color": ""
     },
     {
+      "username": "turnzcs",
+      "count": 1,
+      "color": "#FFFFFF"
+    },
+    {
+      "username": "ucgrifter",
+      "count": 1,
+      "color": "#DAA520"
+    },
+    {
       "username": "utah6666",
       "count": 1,
       "color": ""
@@ -1992,9 +2633,34 @@
       "color": ""
     },
     {
+      "username": "villerium",
+      "count": 1,
+      "color": "#D2691E"
+    },
+    {
+      "username": "vivi_fe",
+      "count": 1,
+      "color": "#8A2BE2"
+    },
+    {
+      "username": "voicecrackw",
+      "count": 1,
+      "color": ""
+    },
+    {
       "username": "voxiis",
       "count": 1,
       "color": "#EFEC00"
+    },
+    {
+      "username": "wastegateactuator",
+      "count": 1,
+      "color": ""
+    },
+    {
+      "username": "we1dzz",
+      "count": 1,
+      "color": ""
     },
     {
       "username": "wohkee",
@@ -2012,9 +2678,9 @@
       "color": ""
     },
     {
-      "username": "young_pub",
+      "username": "xionzxz",
       "count": 1,
-      "color": "#FF0000"
+      "color": "#2E8B57"
     },
     {
       "username": "yutrzn",
@@ -2030,6 +2696,11 @@
       "username": "zoapi22",
       "count": 1,
       "color": "#FF0000"
+    },
+    {
+      "username": "zzFx",
+      "count": 1,
+      "color": "#F06000"
     }
   ],
   "emotes": {
@@ -2145,48 +2816,78 @@
     ],
     "seventv": [
       {
-        "name": "u",
-        "id": "01KN80AW0XF728N9H10PG3AJVV",
-        "count": 105
-      },
-      {
         "name": "THIS",
         "id": "01FRBEQ2CG000CX2YMMPEBH3FK",
-        "count": 104
+        "count": 157
+      },
+      {
+        "name": "u",
+        "id": "01KN80AW0XF728N9H10PG3AJVV",
+        "count": 144
       },
       {
         "name": "TRUCK",
         "id": "01KJEMQ6MXY48XMS2N6HMFJKFG",
-        "count": 54
+        "count": 74
       },
       {
         "name": "LOL",
         "id": "01FZ975PV8000B4AWRZNMVNEXN",
-        "count": 46
+        "count": 64
       },
       {
         "name": "lol",
         "id": "01FC8BR0JG0004KQ7BS2HS4KH0",
-        "count": 41
+        "count": 54
+      },
+      {
+        "name": "nerd",
+        "id": "01G2X7JB18000EXSHAT1P4N5SC",
+        "count": 37
       },
       {
         "name": "xdd",
         "id": "01FF3R5C30000FF5VVCKV49G6J",
-        "count": 26
+        "count": 35
       },
       {
         "name": "nice",
         "id": "01FXJWFXNG000CPSDJXDJW03HB",
-        "count": 24
+        "count": 33
+      },
+      {
+        "name": "o",
+        "id": "01M69CXMPJF2VX65QMEQC3ER9C",
+        "count": 27
       },
       {
         "name": "otag",
         "id": "01GYT25QT8000DVPJKHH13026T",
-        "count": 19
+        "count": 27
       },
       {
         "name": "LO",
         "id": "01JN9NY7XCR7CRPR1NEXC7GCC5",
+        "count": 26
+      },
+      {
+        "name": "nt",
+        "id": "01H9XEAA18000CXXAQ5KGVHWDM",
+        "count": 25
+      },
+      {
+        "name": "lmao",
+        "id": "01FFX09NCG0007P57XYW0BJW32",
+        "count": 22
+      },
+      {
+        "name": "ok",
+        "id": "01G1M77D4R0004YN3NKDRR9YKJ",
+        "count": 22
+      },
+      {
+        "name": "Smelly",
+        "id": "01G48RAFPG000D3DGNAYJJNRAP",
         "count": 18
       },
       {
@@ -2195,58 +2896,88 @@
         "count": 16
       },
       {
-        "name": "nt",
-        "id": "01H9XEAA18000CXXAQ5KGVHWDM",
-        "count": 15
-      },
-      {
-        "name": "o",
-        "id": "01M69CXMPJF2VX65QMEQC3ER9C",
-        "count": 15
-      },
-      {
-        "name": "ok",
-        "id": "01G1M77D4R0004YN3NKDRR9YKJ",
-        "count": 15
-      },
-      {
-        "name": "lmao",
-        "id": "01FFX09NCG0007P57XYW0BJW32",
-        "count": 14
-      },
-      {
-        "name": "Smelly",
-        "id": "01G48RAFPG000D3DGNAYJJNRAP",
-        "count": 11
+        "name": "damn",
+        "id": "01HMYNS8180000WGQMYN6N4HJ0",
+        "count": 16
       },
       {
         "name": "gg",
         "id": "01G1KTDMV00007V6BGFK48Q4DC",
-        "count": 11
+        "count": 16
       },
       {
         "name": "hi",
         "id": "01FFZ7T4TR0003V31D4DMQN5QA",
-        "count": 11
-      },
-      {
-        "name": "o7",
-        "id": "01FS5ZCFG0000500DPPCXJWCP8",
-        "count": 11
-      },
-      {
-        "name": "damn",
-        "id": "01HMYNS8180000WGQMYN6N4HJ0",
-        "count": 10
-      },
-      {
-        "name": "Amogus",
-        "id": "01F6NHAQMR00015NVG2J8J00CX",
-        "count": 9
+        "count": 16
       },
       {
         "name": "aga",
         "id": "01HMBMJPV0000D32KQCYBK4S1D",
+        "count": 15
+      },
+      {
+        "name": "o7",
+        "id": "01FS5ZCFG0000500DPPCXJWCP8",
+        "count": 15
+      },
+      {
+        "name": "yo",
+        "id": "01FTH2YZZ80004Z31N7KWZQ9G5",
+        "count": 15
+      },
+      {
+        "name": "cool",
+        "id": "01JDQ3BW5H9Y17WWSJHAJQA076",
+        "count": 13
+      },
+      {
+        "name": "KEKW",
+        "id": "01F61B1440000991F7SWQNMVX7",
+        "count": 12
+      },
+      {
+        "name": "LMAO",
+        "id": "01HDHDB3W80004BCCZZPM101A2",
+        "count": 12
+      },
+      {
+        "name": "mhm",
+        "id": "01GWBD2YR00002CCPRV6KPX758",
+        "count": 12
+      },
+      {
+        "name": "NA",
+        "id": "01GT9XKX100000ZMA1SVXGJC3C",
+        "count": 11
+      },
+      {
+        "name": "SAJ",
+        "id": "01FK4ZFNDR000CCCJ7DMGD0H94",
+        "count": 11
+      },
+      {
+        "name": "ass17",
+        "id": "01M7ZGCM05KKAAGY2QWS4RRTFE",
+        "count": 11
+      },
+      {
+        "name": "Amogus",
+        "id": "01F6NHAQMR00015NVG2J8J00CX",
+        "count": 10
+      },
+      {
+        "name": "OOOO",
+        "id": "01GB4PT9NG000DGEZ8VYY59RSM",
+        "count": 10
+      },
+      {
+        "name": "lo",
+        "id": "01JZMXYWTQMG9GHAHV9FA20JZ9",
+        "count": 10
+      },
+      {
+        "name": "Sadge",
+        "id": "01EZPG1FN80001SNAW00ADK2DY",
         "count": 9
       },
       {
@@ -2255,13 +2986,13 @@
         "count": 9
       },
       {
-        "name": "yo",
-        "id": "01FTH2YZZ80004Z31N7KWZQ9G5",
-        "count": 9
+        "name": "Norman",
+        "id": "01K0JG8VWPGCBXNZNWFFT473XV",
+        "count": 8
       },
       {
-        "name": "Sadge",
-        "id": "01EZPG1FN80001SNAW00ADK2DY",
+        "name": "WHAT",
+        "id": "01G4ZTECKR0002P97QQ94BDSP4",
         "count": 8
       },
       {
@@ -2270,8 +3001,8 @@
         "count": 8
       },
       {
-        "name": "mhm",
-        "id": "01GWBD2YR00002CCPRV6KPX758",
+        "name": "greg",
+        "id": "01JDYV1SV7NAH9VK9BH2MYQPHS",
         "count": 8
       },
       {
@@ -2280,18 +3011,23 @@
         "count": 8
       },
       {
-        "name": "KEKW",
-        "id": "01F61B1440000991F7SWQNMVX7",
+        "name": "???",
+        "id": "01K8VF2H47SM618RQ3P1QY78T9",
         "count": 7
       },
       {
-        "name": "OOOO",
-        "id": "01GB4PT9NG000DGEZ8VYY59RSM",
+        "name": "Oh",
+        "id": "01HQ5S4MW80008FKJ26EWGDFW9",
         "count": 7
       },
       {
-        "name": "ass17",
-        "id": "01M7ZGCM05KKAAGY2QWS4RRTFE",
+        "name": "WW",
+        "id": "01F71VQYHR000D3ZZ6Q11NR7TV",
+        "count": 7
+      },
+      {
+        "name": "backshots",
+        "id": "01HYP7RJTG0000A4HHXG6MBZ9F",
         "count": 7
       },
       {
@@ -2305,8 +3041,13 @@
         "count": 7
       },
       {
-        "name": "???",
-        "id": "01K8VF2H47SM618RQ3P1QY78T9",
+        "name": "heyy",
+        "id": "01FN25QCP000071FCSB63SB4G4",
+        "count": 7
+      },
+      {
+        "name": "67",
+        "id": "01K91ZKMKBW0EA884967R3MHCM",
         "count": 6
       },
       {
@@ -2315,28 +3056,28 @@
         "count": 6
       },
       {
+        "name": "BatChesting",
+        "id": "01FFEJ2VQ80009CAK0J1468C2W",
+        "count": 6
+      },
+      {
+        "name": "D:",
+        "id": "01GM78BAGR0001WBT5AMQY9YG3",
+        "count": 6
+      },
+      {
+        "name": "GlueTime",
+        "id": "01FE4310XG0009CWPJHVF25B7T",
+        "count": 6
+      },
+      {
+        "name": "HOLY",
+        "id": "01GFW1BAK80001VXKTCH0VEANC",
+        "count": 6
+      },
+      {
         "name": "LETSGOOO",
         "id": "01F7HHEMHR000EMPHK5YSZVM79",
-        "count": 6
-      },
-      {
-        "name": "LMAO",
-        "id": "01HDHDB3W80004BCCZZPM101A2",
-        "count": 6
-      },
-      {
-        "name": "NA",
-        "id": "01GT9XKX100000ZMA1SVXGJC3C",
-        "count": 6
-      },
-      {
-        "name": "Oh",
-        "id": "01HQ5S4MW80008FKJ26EWGDFW9",
-        "count": 6
-      },
-      {
-        "name": "SAJ",
-        "id": "01FK4ZFNDR000CCCJ7DMGD0H94",
         "count": 6
       },
       {
@@ -2345,18 +3086,18 @@
         "count": 6
       },
       {
-        "name": "WW",
-        "id": "01F71VQYHR000D3ZZ6Q11NR7TV",
+        "name": "WTF",
+        "id": "01FMXQS54000071FCSB63SAJSM",
         "count": 6
       },
       {
-        "name": "cool",
-        "id": "01JDQ3BW5H9Y17WWSJHAJQA076",
+        "name": "geeg",
+        "id": "01KX6PCB6NETY08DB9KN4D3Z0R",
         "count": 6
       },
       {
-        "name": "heyy",
-        "id": "01FN25QCP000071FCSB63SB4G4",
+        "name": "jorkinR",
+        "id": "01HSCRRQBR0006X5PBHDB22PN5",
         "count": 6
       },
       {
@@ -2370,13 +3111,33 @@
         "count": 6
       },
       {
-        "name": "67",
-        "id": "01K91ZKMKBW0EA884967R3MHCM",
+        "name": "otagSmile",
+        "id": "01M6GM8J6XFMTF0GGAFFA9G2MT",
+        "count": 6
+      },
+      {
+        "name": "smh",
+        "id": "01F6R50PYR0004V0XPDH2CKXCH",
+        "count": 6
+      },
+      {
+        "name": "...",
+        "id": "01JGCZTXGQMEQ3FGH2SM8033R6",
         "count": 5
       },
       {
-        "name": "D:",
-        "id": "01GM78BAGR0001WBT5AMQY9YG3",
+        "name": "....",
+        "id": "01JM5VD1KCW6AHE5NN10JJM6XA",
+        "count": 5
+      },
+      {
+        "name": "AAAA",
+        "id": "01FC4W70J80005D6HG0ANTP023",
+        "count": 5
+      },
+      {
+        "name": "HOLD",
+        "id": "01HC6CX46G000EG661N979ZKDA",
         "count": 5
       },
       {
@@ -2385,23 +3146,38 @@
         "count": 5
       },
       {
+        "name": "Jamgie",
+        "id": "01GAJBNT780004XAVG6P7AZAK2",
+        "count": 5
+      },
+      {
+        "name": "Okay",
+        "id": "01HWSF332G000EPPN7X3TJJK5M",
+        "count": 5
+      },
+      {
         "name": "Pog",
         "id": "01EZTCN91800012PTN006Q50PR",
         "count": 5
       },
       {
-        "name": "greg",
-        "id": "01JDYV1SV7NAH9VK9BH2MYQPHS",
+        "name": "SALAMIhand",
+        "id": "01FEMA8AC0000AEZ0QNPT4F7RW",
         "count": 5
       },
       {
-        "name": "lo",
-        "id": "01JZMXYWTQMG9GHAHV9FA20JZ9",
+        "name": "frfr",
+        "id": "01FYM51X000003KQDBF7EMB4YF",
         "count": 5
       },
       {
-        "name": "otagSmile",
-        "id": "01M6GM8J6XFMTF0GGAFFA9G2MT",
+        "name": "hyza",
+        "id": "01JSMQ8H7CR95FNN6ZYRE8T5BM",
+        "count": 5
+      },
+      {
+        "name": "omg",
+        "id": "01GZ0CV9X00005P9GHXRGF5X23",
         "count": 5
       },
       {
@@ -2410,13 +3186,13 @@
         "count": 5
       },
       {
-        "name": "smh",
-        "id": "01F6R50PYR0004V0XPDH2CKXCH",
+        "name": "xd",
+        "id": "01G7HBWGZ8000DJJQKZ99T0A2Y",
         "count": 5
       },
       {
-        "name": "....",
-        "id": "01JM5VD1KCW6AHE5NN10JJM6XA",
+        "name": "FUCK",
+        "id": "01KJEN9ZRG8SG6TR2292VPJ3RH",
         "count": 4
       },
       {
@@ -2430,13 +3206,18 @@
         "count": 4
       },
       {
-        "name": "WHAT",
-        "id": "01G4ZTECKR0002P97QQ94BDSP4",
+        "name": "NAILS",
+        "id": "01GRKSG9E000091TEC1A28HSM5",
         "count": 4
       },
       {
-        "name": "WTF",
-        "id": "01FMXQS54000071FCSB63SAJSM",
+        "name": "Think",
+        "id": "01FMQ8FPKR000EXJQ7MWJVQBHY",
+        "count": 4
+      },
+      {
+        "name": "buhbye",
+        "id": "01H9H0EWRG0008QVVK15MGHW3R",
         "count": 4
       },
       {
@@ -2445,19 +3226,39 @@
         "count": 4
       },
       {
+        "name": "classic",
+        "id": "01GBPSCGR00007Q17796BDN5AJ",
+        "count": 4
+      },
+      {
+        "name": "gato",
+        "id": "01GY7JTKS000027TE4B7NHA55A",
+        "count": 4
+      },
+      {
+        "name": "jojo",
+        "id": "01J21R5Y48000EVTWF9ZSDNQXY",
+        "count": 4
+      },
+      {
+        "name": "jorkin",
+        "id": "01HSCQYDJ80006X5PBHDB22PKE",
+        "count": 4
+      },
+      {
         "name": "k3nyonnn",
         "id": "01GWNWHKH8000DW9XSR9D60FZC",
         "count": 4
       },
       {
-        "name": "omg",
-        "id": "01GZ0CV9X00005P9GHXRGF5X23",
+        "name": "oof",
+        "id": "01GJMTSN5R0002NDCCYASGEAX9",
         "count": 4
       },
       {
-        "name": "0",
-        "id": "01K0P7G9KMXVYHMS8ER9NXCDVV",
-        "count": 3
+        "name": "owoCheer",
+        "id": "01H4WW9G4R000CFM42WXQQ4M5E",
+        "count": 4
       },
       {
         "name": ":3",
@@ -2467,6 +3268,16 @@
       {
         "name": "ACTUALLY",
         "id": "01GM79B710000AA92QX5F4SV3F",
+        "count": 3
+      },
+      {
+        "name": "ALERT",
+        "id": "01FWMJG56R0003G26ZWQ26BF2A",
+        "count": 3
+      },
+      {
+        "name": "ALO",
+        "id": "01FGFJG39R00021TQRJX35MT9B",
         "count": 3
       },
       {
@@ -2485,28 +3296,8 @@
         "count": 3
       },
       {
-        "name": "FUCK",
-        "id": "01KJEN9ZRG8SG6TR2292VPJ3RH",
-        "count": 3
-      },
-      {
-        "name": "HOLD",
-        "id": "01HC6CX46G000EG661N979ZKDA",
-        "count": 3
-      },
-      {
-        "name": "HOLY",
-        "id": "01GFW1BAK80001VXKTCH0VEANC",
-        "count": 3
-      },
-      {
         "name": "HmmNotes",
         "id": "01FW8J8YXG000272ZDN060KM8V",
-        "count": 3
-      },
-      {
-        "name": "Jamgie",
-        "id": "01GAJBNT780004XAVG6P7AZAK2",
         "count": 3
       },
       {
@@ -2515,13 +3306,33 @@
         "count": 3
       },
       {
+        "name": "Mary",
+        "id": "01FREEZRDG00084PQ73P1BY788",
+        "count": 3
+      },
+      {
         "name": "Maybe",
         "id": "01FY11HGGR000C51Q9M9GQQ5A8",
         "count": 3
       },
       {
-        "name": "Okay",
-        "id": "01HWSF332G000EPPN7X3TJJK5M",
+        "name": "Pffttt",
+        "id": "01J26Y1XK80008MXTHGERYDXSD",
+        "count": 3
+      },
+      {
+        "name": "SHIT",
+        "id": "01FP61SZEG000EJT2EVEY3JCNF",
+        "count": 3
+      },
+      {
+        "name": "ass11",
+        "id": "01KEMYNXQ0GPJ810DJ564KS56Z",
+        "count": 3
+      },
+      {
+        "name": "awoo",
+        "id": "01HSPH80X00005YGAS2SZWDJ88",
         "count": 3
       },
       {
@@ -2530,8 +3341,18 @@
         "count": 3
       },
       {
+        "name": "fu",
+        "id": "01FPZ6Q20G00012BSSSDMAZWTP",
+        "count": 3
+      },
+      {
         "name": "gooseJAM",
         "id": "01FWKEVP300007HXQ5EXHFKF48",
+        "count": 3
+      },
+      {
+        "name": "gup",
+        "id": "01HQKTJDNR000BWZJ3XNXPVVW9",
         "count": 3
       },
       {
@@ -2540,13 +3361,13 @@
         "count": 3
       },
       {
-        "name": "hyza",
-        "id": "01JSMQ8H7CR95FNN6ZYRE8T5BM",
+        "name": "larth",
+        "id": "01H4T3KFQR000CFM42WXQQ420K",
         "count": 3
       },
       {
-        "name": "jojo",
-        "id": "01J21R5Y48000EVTWF9ZSDNQXY",
+        "name": "megaSadge",
+        "id": "01H9MB4NZ80007834XFRAEPWV0",
         "count": 3
       },
       {
@@ -2560,13 +3381,13 @@
         "count": 3
       },
       {
-        "name": "otagSad",
-        "id": "01HSET5H300008HMCV2RY7MXDY",
+        "name": "otagLeave",
+        "id": "01HV5T5Q60000ED7XZG6NXN7NS",
         "count": 3
       },
       {
-        "name": "owoCheer",
-        "id": "01H4WW9G4R000CFM42WXQQ4M5E",
+        "name": "otagSad",
+        "id": "01HSET5H300008HMCV2RY7MXDY",
         "count": 3
       },
       {
@@ -2575,14 +3396,19 @@
         "count": 3
       },
       {
-        "name": "xd",
-        "id": "01G7HBWGZ8000DJJQKZ99T0A2Y",
+        "name": "pepoJS",
+        "id": "01FFG8W0A00009CAK0J1468J80",
         "count": 3
       },
       {
-        "name": "...",
-        "id": "01JGCZTXGQMEQ3FGH2SM8033R6",
-        "count": 2
+        "name": "poor",
+        "id": "01GBFZ6ZJ8000CRDCG0DV7KG3M",
+        "count": 3
+      },
+      {
+        "name": "sneaky",
+        "id": "01K5RZ9Z5JA5KRBHM4Y8T8S0D0",
+        "count": 3
       },
       {
         "name": "5Head",
@@ -2590,8 +3416,33 @@
         "count": 2
       },
       {
-        "name": "AAAA",
-        "id": "01FC4W70J80005D6HG0ANTP023",
+        "name": ":0",
+        "id": "01GNTJQ6KG000F4Q216SQ40KGY",
+        "count": 2
+      },
+      {
+        "name": "????",
+        "id": "01HFD1Z2HG0009W20WFPVWQXPC",
+        "count": 2
+      },
+      {
+        "name": "ACTINUP",
+        "id": "01F6Q3MQ5R00015Y8FNQB32H1M",
+        "count": 2
+      },
+      {
+        "name": "Aware",
+        "id": "01FFWH9WV80000JT8GHDKHJNZC",
+        "count": 2
+      },
+      {
+        "name": "Clap",
+        "id": "01F6NE9AER000CKKT9BSDYGT0J",
+        "count": 2
+      },
+      {
+        "name": "Concerned",
+        "id": "01G55AX00R000B2BBGEQH5KW8K",
         "count": 2
       },
       {
@@ -2605,6 +3456,11 @@
         "count": 2
       },
       {
+        "name": "FLASHBANG",
+        "id": "01F7CTADRG000351ERP2WA0ME9",
+        "count": 2
+      },
+      {
         "name": "GAMBA",
         "id": "01G3WEGZN0000ET2J0MQP5YJ0G",
         "count": 2
@@ -2615,8 +3471,13 @@
         "count": 2
       },
       {
-        "name": "Mary",
-        "id": "01FREEZRDG00084PQ73P1BY788",
+        "name": "Looking",
+        "id": "01GS1ACRQG000AT2XYDAE27GFM",
+        "count": 2
+      },
+      {
+        "name": "MODS",
+        "id": "01GPAAY4Z00008ACJXHYNV5FKX",
         "count": 2
       },
       {
@@ -2630,8 +3491,13 @@
         "count": 2
       },
       {
-        "name": "Norman",
-        "id": "01K0JG8VWPGCBXNZNWFFT473XV",
+        "name": "OMEGALOOL",
+        "id": "01F7D9Y9VG000C4GAZK6TZDKNP",
+        "count": 2
+      },
+      {
+        "name": "OUGH",
+        "id": "01JHGZ07PHYG61ETSGZX4KMCFP",
         "count": 2
       },
       {
@@ -2640,8 +3506,8 @@
         "count": 2
       },
       {
-        "name": "Pffttt",
-        "id": "01J26Y1XK80008MXTHGERYDXSD",
+        "name": "Peace",
+        "id": "01H3YN7XBG000BH97SCKY1D88B",
         "count": 2
       },
       {
@@ -2665,8 +3531,13 @@
         "count": 2
       },
       {
-        "name": "awoo",
-        "id": "01HSPH80X00005YGAS2SZWDJ88",
+        "name": "YIPPIE",
+        "id": "01GSV5XJF8000FNKGF7EZANYM9",
+        "count": 2
+      },
+      {
+        "name": "booger",
+        "id": "01HEK8YK3R000F04B9QAPRHVG2",
         "count": 2
       },
       {
@@ -2680,18 +3551,18 @@
         "count": 2
       },
       {
-        "name": "buhbye",
-        "id": "01H9H0EWRG0008QVVK15MGHW3R",
-        "count": 2
-      },
-      {
-        "name": "classic",
-        "id": "01GBPSCGR00007Q17796BDN5AJ",
-        "count": 2
-      },
-      {
         "name": "dancer",
         "id": "01M0SX2SQ9BT7TN2NQQQ8M01KN",
+        "count": 2
+      },
+      {
+        "name": "deadass",
+        "id": "01GAN2W85G000A5BXGY3W306GE",
+        "count": 2
+      },
+      {
+        "name": "deagle",
+        "id": "01J9SQPBYG0009Y31ZJEZ3K404",
         "count": 2
       },
       {
@@ -2700,23 +3571,13 @@
         "count": 2
       },
       {
-        "name": "fu",
-        "id": "01FPZ6Q20G00012BSSSDMAZWTP",
-        "count": 2
-      },
-      {
-        "name": "gato",
-        "id": "01GY7JTKS000027TE4B7NHA55A",
-        "count": 2
-      },
-      {
         "name": "glorpNotL",
         "id": "01J3S3MCXR0008PT8PKHDP8ZYA",
         "count": 2
       },
       {
-        "name": "gup",
-        "id": "01HQKTJDNR000BWZJ3XNXPVVW9",
+        "name": "hesRight",
+        "id": "01J932A9T800052JEZE5Z8VHZM",
         "count": 2
       },
       {
@@ -2725,23 +3586,23 @@
         "count": 2
       },
       {
-        "name": "larth",
-        "id": "01H4T3KFQR000CFM42WXQQ420K",
-        "count": 2
-      },
-      {
         "name": "lookUp",
         "id": "01GJFYF34R0005HY7D89CG9FAH",
         "count": 2
       },
       {
-        "name": "oga",
-        "id": "01KBVB7F0259BN58HB0M9K99EQ",
+        "name": "meow",
+        "id": "01F6NCKMP000052X5637DW2XDY",
         "count": 2
       },
       {
-        "name": "oof",
-        "id": "01GJMTSN5R0002NDCCYASGEAX9",
+        "name": "mort",
+        "id": "01F6N58M5R0004P7N4A9PK7KD9",
+        "count": 2
+      },
+      {
+        "name": "oga",
+        "id": "01KBVB7F0259BN58HB0M9K99EQ",
         "count": 2
       },
       {
@@ -2755,8 +3616,8 @@
         "count": 2
       },
       {
-        "name": "otagLeave",
-        "id": "01HV5T5Q60000ED7XZG6NXN7NS",
+        "name": "otagFinger",
+        "id": "01K0736MKV4FFZYPW28YCQ8J5T",
         "count": 2
       },
       {
@@ -2765,8 +3626,13 @@
         "count": 2
       },
       {
-        "name": "p",
-        "id": "01KKP1R7T3Q22T6BYEGFX1JS13",
+        "name": "otaggi",
+        "id": "01KD6YTBX05DX449BWZQV8PPH2",
+        "count": 2
+      },
+      {
+        "name": "peepoCheer",
+        "id": "01F72V2NF0000FRPBRWS3CZZ9S",
         "count": 2
       },
       {
@@ -2780,13 +3646,8 @@
         "count": 2
       },
       {
-        "name": "pepoJS",
-        "id": "01FFG8W0A00009CAK0J1468J80",
-        "count": 2
-      },
-      {
-        "name": "poor",
-        "id": "01GBFZ6ZJ8000CRDCG0DV7KG3M",
+        "name": "ruh",
+        "id": "01GRZR50FR0001BYFR1F8C8SEV",
         "count": 2
       },
       {
@@ -2795,8 +3656,8 @@
         "count": 2
       },
       {
-        "name": "sneaky",
-        "id": "01K5RZ9Z5JA5KRBHM4Y8T8S0D0",
+        "name": "test",
+        "id": "01FK7ZWBCG000CCCJ7DMGD0SGJ",
         "count": 2
       },
       {
@@ -2820,18 +3681,33 @@
         "count": 2
       },
       {
-        "name": "????",
-        "id": "01HFD1Z2HG0009W20WFPVWQXPC",
+        "name": "0-0",
+        "id": "01HQ65F1Z8000BET8PBZNYJ5TA",
         "count": 1
       },
       {
-        "name": "ALERT",
-        "id": "01FWMJG56R0003G26ZWQ26BF2A",
+        "name": "1G",
+        "id": "01FT2V3VWG000CS587T97X9K8Q",
         "count": 1
       },
       {
-        "name": "ALO",
-        "id": "01FGFJG39R00021TQRJX35MT9B",
+        "name": ":b",
+        "id": "01H212CQY8000D9DEP10Z93JA9",
+        "count": 1
+      },
+      {
+        "name": "ADDICTED",
+        "id": "01GTRFT4T80008E5SMVKQ8XYD3",
+        "count": 1
+      },
+      {
+        "name": "ASSEMBLE",
+        "id": "01GWDGXVG0000FVNNHM4H1HZRF",
+        "count": 1
+      },
+      {
+        "name": "AYOO",
+        "id": "01F9JATJB0000E0F0BJY6NY0W6",
         "count": 1
       },
       {
@@ -2840,8 +3716,18 @@
         "count": 1
       },
       {
-        "name": "Aware",
-        "id": "01FFWH9WV80000JT8GHDKHJNZC",
+        "name": "Asleep",
+        "id": "01FSNVDG3G0007E5TN8YT2BM9A",
+        "count": 1
+      },
+      {
+        "name": "AustinCS",
+        "id": "01J2AVRVZ80007AT0V8BHHKA2E",
+        "count": 1
+      },
+      {
+        "name": "BIGNATURALS",
+        "id": "01JNW71ZEE1WADJ1E78M3G5QX1",
         "count": 1
       },
       {
@@ -2852,6 +3738,11 @@
       {
         "name": "BRUH",
         "id": "01FTG437JG0003AV56G21Q61XR",
+        "count": 1
+      },
+      {
+        "name": "Baldge",
+        "id": "01GXH3S0580008FH1TYNP00JV7",
         "count": 1
       },
       {
@@ -2870,6 +3761,11 @@
         "count": 1
       },
       {
+        "name": "CatThink",
+        "id": "01JH11MT15AGN75WV0MA0F2DNP",
+        "count": 1
+      },
+      {
         "name": "Chatting",
         "id": "01FBZESCNR000A6AWCB1X558GZ",
         "count": 1
@@ -2880,13 +3776,8 @@
         "count": 1
       },
       {
-        "name": "Clap",
-        "id": "01F6NE9AER000CKKT9BSDYGT0J",
-        "count": 1
-      },
-      {
-        "name": "Concerned",
-        "id": "01G55AX00R000B2BBGEQH5KW8K",
+        "name": "Cooked",
+        "id": "01JJ0D0C2XWZ640NP4WJKB8MYX",
         "count": 1
       },
       {
@@ -2900,8 +3791,28 @@
         "count": 1
       },
       {
-        "name": "FLASHBANG",
-        "id": "01F7CTADRG000351ERP2WA0ME9",
+        "name": "Doglookinghappyandswinging",
+        "id": "01FM7NZB10000D6HG894PC5G8M",
+        "count": 1
+      },
+      {
+        "name": "FatFuck",
+        "id": "01FWVY2DT80007HXQ5EXHFKVV6",
+        "count": 1
+      },
+      {
+        "name": "FirstTimeChadder",
+        "id": "01HD4A2ZF80001XXDZ5G61G553",
+        "count": 1
+      },
+      {
+        "name": "FirstTimeShithead",
+        "id": "01H62247R0000797KPJXA8YJ9W",
+        "count": 1
+      },
+      {
+        "name": "Freak",
+        "id": "01GYET03G80009YHTCCCWYZ82K",
         "count": 1
       },
       {
@@ -2922,6 +3833,11 @@
       {
         "name": "Greg",
         "id": "01FQK7AJCG00047NQ4ZN4BAGSV",
+        "count": 1
+      },
+      {
+        "name": "HAHAHA",
+        "id": "01F6QA9RJ000015Y8FNQBDBNQ4",
         "count": 1
       },
       {
@@ -2950,6 +3866,11 @@
         "count": 1
       },
       {
+        "name": "Hmm",
+        "id": "01FEMR87C8000CADYKPV8E8J7K",
+        "count": 1
+      },
+      {
         "name": "HmmCouncil",
         "id": "01FD699HW00005YCVRXRSMZX5E",
         "count": 1
@@ -2970,6 +3891,11 @@
         "count": 1
       },
       {
+        "name": "LETSFUCKINGSHIT",
+        "id": "01FJQ8MGJ8000FZHS49NWQSWFG",
+        "count": 1
+      },
+      {
         "name": "LL",
         "id": "01GM9KF3DG000BZRQY6FHS9QBF",
         "count": 1
@@ -2980,13 +3906,8 @@
         "count": 1
       },
       {
-        "name": "Looking",
-        "id": "01GS1ACRQG000AT2XYDAE27GFM",
-        "count": 1
-      },
-      {
-        "name": "MODS",
-        "id": "01GPAAY4Z00008ACJXHYNV5FKX",
+        "name": "MAN",
+        "id": "01FD31ZZHR00082PY8YNAQMJHX",
         "count": 1
       },
       {
@@ -3010,8 +3931,8 @@
         "count": 1
       },
       {
-        "name": "NAILS",
-        "id": "01GRKSG9E000091TEC1A28HSM5",
+        "name": "Mythic",
+        "id": "01GV7FW4SR0000PKM88SSKF0FS",
         "count": 1
       },
       {
@@ -3020,18 +3941,18 @@
         "count": 1
       },
       {
+        "name": "NOPE",
+        "id": "01F6NEM91G0004MD732H93PR1C",
+        "count": 1
+      },
+      {
+        "name": "NOPERS",
+        "id": "01F6MDFYC80005TFYTWP1XJFSM",
+        "count": 1
+      },
+      {
         "name": "NOTED",
         "id": "01F6NTZKE00003C6R1CKK6NTTF",
-        "count": 1
-      },
-      {
-        "name": "OMEGALOOL",
-        "id": "01F7D9Y9VG000C4GAZK6TZDKNP",
-        "count": 1
-      },
-      {
-        "name": "OUGH",
-        "id": "01JHGZ07PHYG61ETSGZX4KMCFP",
         "count": 1
       },
       {
@@ -3042,6 +3963,11 @@
       {
         "name": "Ohio",
         "id": "01GJND6JW8000BH32BX60MV4EE",
+        "count": 1
+      },
+      {
+        "name": "OkayMan",
+        "id": "01FAJC7XP00002R979W3KDEMZ4",
         "count": 1
       },
       {
@@ -3080,8 +4006,28 @@
         "count": 1
       },
       {
+        "name": "PepeLa",
+        "id": "01F6N6G9PR00052X5637DP4X6X",
+        "count": 1
+      },
+      {
+        "name": "PepePunch",
+        "id": "01FSADTD0G0006WSV3K6GFYZP5",
+        "count": 1
+      },
+      {
+        "name": "Pointless",
+        "id": "01GWXY9H48000CAAEBP2XKP65M",
+        "count": 1
+      },
+      {
         "name": "ReallyFuckingMad",
         "id": "01FQ1GTQJ80005G17242N6NC7E",
+        "count": 1
+      },
+      {
+        "name": "ReallyGun",
+        "id": "01GQ2XB48G000F8SBVNAFDHV4E",
         "count": 1
       },
       {
@@ -3090,8 +4036,8 @@
         "count": 1
       },
       {
-        "name": "SALAMIhand",
-        "id": "01FEMA8AC0000AEZ0QNPT4F7RW",
+        "name": "SALAMI",
+        "id": "01GRW7836R0007ZTT4PGX2FEQA",
         "count": 1
       },
       {
@@ -3100,13 +4046,28 @@
         "count": 1
       },
       {
-        "name": "SHIT",
-        "id": "01FP61SZEG000EJT2EVEY3JCNF",
+        "name": "SMH",
+        "id": "01FQ98TKT0000FX658SRNP1BXC",
         "count": 1
       },
       {
         "name": "Saddies",
         "id": "01FKGTAD58000CCCJ7DMGD1QAB",
+        "count": 1
+      },
+      {
+        "name": "Shut",
+        "id": "01F7VDYQ60000AHRH1HWVS5AVT",
+        "count": 1
+      },
+      {
+        "name": "SkeletonPls",
+        "id": "01F79MQT7G0001Q55TEC9RWRW6",
+        "count": 1
+      },
+      {
+        "name": "SkeletonRun",
+        "id": "01KC4A4BB0TYC4K6YVA1B1ZV9D",
         "count": 1
       },
       {
@@ -3150,18 +4111,38 @@
         "count": 1
       },
       {
+        "name": "WideAmongUsGaySex",
+        "id": "01FZWN4Z4R0001KK0YG7DRGGHN",
+        "count": 1
+      },
+      {
+        "name": "YAPPING",
+        "id": "01GFAGHC300009751C3WBKGPZM",
+        "count": 1
+      },
+      {
         "name": "YEP",
         "id": "01F6PPENA80002RDNAW6F35V4X",
         "count": 1
       },
       {
-        "name": "YIPPIE",
-        "id": "01GSV5XJF8000FNKGF7EZANYM9",
+        "name": "aaAAAA",
+        "id": "01FA24WN90000CBKVRMD7M2Y4Y",
         "count": 1
       },
       {
         "name": "agaFeet",
         "id": "01JG59C6QX5RVD5ZQTABAN6MJP",
+        "count": 1
+      },
+      {
+        "name": "agahi",
+        "id": "01J244ERJG000A78Z503AX8PTC",
+        "count": 1
+      },
+      {
+        "name": "agony",
+        "id": "01KH3T9SE7PRKJN5JWANMN0RBR",
         "count": 1
       },
       {
@@ -3175,8 +4156,23 @@
         "count": 1
       },
       {
-        "name": "ass11",
-        "id": "01KEMYNXQ0GPJ810DJ564KS56Z",
+        "name": "arnoldHalt",
+        "id": "01EZPK39HG00077NX500A43YDD",
+        "count": 1
+      },
+      {
+        "name": "ass4",
+        "id": "01KDFX36A7YSK1V4Y3N3HXTX4F",
+        "count": 1
+      },
+      {
+        "name": "ass69",
+        "id": "01KZENBJPKKD13E68QA7RRTJE8",
+        "count": 1
+      },
+      {
+        "name": "boo",
+        "id": "01GXNQ61F80008QEJJ2GR2DTH8",
         "count": 1
       },
       {
@@ -3200,6 +4196,11 @@
         "count": 1
       },
       {
+        "name": "catYep",
+        "id": "01FCJPHMT00008XKZT17QKXE7W",
+        "count": 1
+      },
+      {
         "name": "clappi",
         "id": "01H9JADJJR0008QVVK15MGJ4NY",
         "count": 1
@@ -3210,8 +4211,8 @@
         "count": 1
       },
       {
-        "name": "deagle",
-        "id": "01J9SQPBYG0009Y31ZJEZ3K404",
+        "name": "dansi",
+        "id": "01JNCMMSMK7WZ48ACN0YYFGSCR",
         "count": 1
       },
       {
@@ -3230,8 +4231,13 @@
         "count": 1
       },
       {
-        "name": "frfr",
-        "id": "01FYM51X000003KQDBF7EMB4YF",
+        "name": "flom",
+        "id": "01H81SN0D00007YYAR7ZH2KDR9",
+        "count": 1
+      },
+      {
+        "name": "frogWide",
+        "id": "01HEVJBX8000099ZKBHPX1KNAN",
         "count": 1
       },
       {
@@ -3270,13 +4276,18 @@
         "count": 1
       },
       {
-        "name": "hesRight",
-        "id": "01J932A9T800052JEZE5Z8VHZM",
+        "name": "hii",
+        "id": "01GANVR6W00002BYDG2PSNG4PK",
         "count": 1
       },
       {
-        "name": "hii",
-        "id": "01GANVR6W00002BYDG2PSNG4PK",
+        "name": "hmm",
+        "id": "01G357WCVG0004JR3T5PESQKYQ",
+        "count": 1
+      },
+      {
+        "name": "huhh",
+        "id": "01FPGBSQJ0000DHM16P6K6P7Y2",
         "count": 1
       },
       {
@@ -3315,16 +4326,6 @@
         "count": 1
       },
       {
-        "name": "megaSadge",
-        "id": "01H9MB4NZ80007834XFRAEPWV0",
-        "count": 1
-      },
-      {
-        "name": "meow",
-        "id": "01F6NCKMP000052X5637DW2XDY",
-        "count": 1
-      },
-      {
         "name": "mommy",
         "id": "01FTJ3Y2NG0009FNT3YE402D9X",
         "count": 1
@@ -3332,11 +4333,6 @@
       {
         "name": "monkaGasp",
         "id": "01FM5PCQKG000B3TR3VAP7TAZR",
-        "count": 1
-      },
-      {
-        "name": "mort",
-        "id": "01F6N58M5R0004P7N4A9PK7KD9",
         "count": 1
       },
       {
@@ -3350,13 +4346,13 @@
         "count": 1
       },
       {
-        "name": "nerd",
-        "id": "01G2X7JB18000EXSHAT1P4N5SC",
+        "name": "okak",
+        "id": "01HDXH46PG000DR138X30ZPN7N",
         "count": 1
       },
       {
-        "name": "okak",
-        "id": "01HDXH46PG000DR138X30ZPN7N",
+        "name": "om",
+        "id": "01FET023A8000C9XXF2H0G0AQF",
         "count": 1
       },
       {
@@ -3397,11 +4393,6 @@
       {
         "name": "otagFightingInTurkishIndependenceWarAgainstLizun",
         "id": "01J02H21C00008JR3QQMJSH04F",
-        "count": 1
-      },
-      {
-        "name": "otagFinger",
-        "id": "01K0736MKV4FFZYPW28YCQ8J5T",
         "count": 1
       },
       {
@@ -3455,11 +4446,6 @@
         "count": 1
       },
       {
-        "name": "otaggi",
-        "id": "01KD6YTBX05DX449BWZQV8PPH2",
-        "count": 1
-      },
-      {
         "name": "otaghelmet",
         "id": "01J15V9FRR0009FDH2TFTXS4AJ",
         "count": 1
@@ -3480,8 +4466,8 @@
         "count": 1
       },
       {
-        "name": "peepoCheer",
-        "id": "01F72V2NF0000FRPBRWS3CZZ9S",
+        "name": "peepoBye",
+        "id": "01F6Q09DJR00015Y8FNQBDEPQK",
         "count": 1
       },
       {
@@ -3500,8 +4486,18 @@
         "count": 1
       },
       {
+        "name": "peepoPooPoo",
+        "id": "01FAJS69EG00093YGWG35T0VPJ",
+        "count": 1
+      },
+      {
         "name": "pepeCringe",
         "id": "01F63FMC5G000C5JJ7RZAXBJVA",
+        "count": 1
+      },
+      {
+        "name": "perchance",
+        "id": "01J29ANFSG000D1KV1N8N82WM2",
         "count": 1
       },
       {
@@ -3520,6 +4516,16 @@
         "count": 1
       },
       {
+        "name": "slayyy",
+        "id": "01GW1H21F00003PARJZCKDGSZY",
+        "count": 1
+      },
+      {
+        "name": "smileW",
+        "id": "01FGYM3AFG00096T3FQZKZQM6V",
+        "count": 1
+      },
+      {
         "name": "sob",
         "id": "01FWSB9VX80007YZP2DR4NVXJG",
         "count": 1
@@ -3530,8 +4536,18 @@
         "count": 1
       },
       {
+        "name": "stopbeingmean",
+        "id": "01GP36X05R00052P9ACB6HGNGV",
+        "count": 1
+      },
+      {
         "name": "sureDude",
         "id": "01GSY2374R0004HNG7XJDSGZAD",
+        "count": 1
+      },
+      {
+        "name": "sus",
+        "id": "01HEKHE1MG0006REJ2K5EAP1N2",
         "count": 1
       },
       {
@@ -3540,8 +4556,18 @@
         "count": 1
       },
       {
+        "name": "truckbed",
+        "id": "01JANVGKZFTVJ3W8AG54FAZZXX",
+        "count": 1
+      },
+      {
         "name": "truckloveFrog",
         "id": "01H8QR3VMR0001327T33JVW2BQ",
+        "count": 1
+      },
+      {
+        "name": "turntheassoff",
+        "id": "01KFEV8Y1DGGYZM1XRQMC24R1Z",
         "count": 1
       },
       {
@@ -3595,18 +4621,8 @@
         "count": 0
       },
       {
-        "name": "0-0",
-        "id": "01HQ65F1Z8000BET8PBZNYJ5TA",
-        "count": 0
-      },
-      {
         "name": "10KPC",
         "id": "01GJB1ERTG00084XYBSX3G4HN7",
-        "count": 0
-      },
-      {
-        "name": "1G",
-        "id": "01FT2V3VWG000CS587T97X9K8Q",
         "count": 0
       },
       {
@@ -3645,28 +4661,8 @@
         "count": 0
       },
       {
-        "name": ":0",
-        "id": "01GNTJQ6KG000F4Q216SQ40KGY",
-        "count": 0
-      },
-      {
-        "name": ":b",
-        "id": "01H212CQY8000D9DEP10Z93JA9",
-        "count": 0
-      },
-      {
         "name": "ABOBA",
         "id": "01HAZ9VXPG0005HE0A9M4Z1YQ6",
-        "count": 0
-      },
-      {
-        "name": "ACTINUP",
-        "id": "01F6Q3MQ5R00015Y8FNQB32H1M",
-        "count": 0
-      },
-      {
-        "name": "ADDICTED",
-        "id": "01GTRFT4T80008E5SMVKQ8XYD3",
         "count": 0
       },
       {
@@ -3700,18 +4696,8 @@
         "count": 0
       },
       {
-        "name": "ASSEMBLE",
-        "id": "01GWDGXVG0000FVNNHM4H1HZRF",
-        "count": 0
-      },
-      {
         "name": "AYO",
         "id": "01HQ1Y1VVR000484ZKWEX3R85G",
-        "count": 0
-      },
-      {
-        "name": "AYOO",
-        "id": "01F9JATJB0000E0F0BJY6NY0W6",
         "count": 0
       },
       {
@@ -3727,16 +4713,6 @@
       {
         "name": "AlienPls3",
         "id": "01F6M5ZD3R0002B6P5MWZDK80C",
-        "count": 0
-      },
-      {
-        "name": "Asleep",
-        "id": "01FSNVDG3G0007E5TN8YT2BM9A",
-        "count": 0
-      },
-      {
-        "name": "AustinCS",
-        "id": "01J2AVRVZ80007AT0V8BHHKA2E",
         "count": 0
       },
       {
@@ -3772,11 +4748,6 @@
       {
         "name": "BASED",
         "id": "01FN6QDRZ800071FCSB63SBMA9",
-        "count": 0
-      },
-      {
-        "name": "BIGNATURALS",
-        "id": "01JNW71ZEE1WADJ1E78M3G5QX1",
         "count": 0
       },
       {
@@ -3840,18 +4811,8 @@
         "count": 0
       },
       {
-        "name": "Baldge",
-        "id": "01GXH3S0580008FH1TYNP00JV7",
-        "count": 0
-      },
-      {
         "name": "Basedge",
         "id": "01F6SDYQVG00053E74RSRZBJEQ",
-        "count": 0
-      },
-      {
-        "name": "BatChesting",
-        "id": "01FFEJ2VQ80009CAK0J1468C2W",
         "count": 0
       },
       {
@@ -3945,11 +4906,6 @@
         "count": 0
       },
       {
-        "name": "CatThink",
-        "id": "01JH11MT15AGN75WV0MA0F2DNP",
-        "count": 0
-      },
-      {
         "name": "CatTime",
         "id": "01HQ5JDRX00000D7GK7EKR9N1Z",
         "count": 0
@@ -4002,11 +4958,6 @@
       {
         "name": "Considering",
         "id": "01H9T8T4M80009A91MKCXRPCMM",
-        "count": 0
-      },
-      {
-        "name": "Cooked",
-        "id": "01JJ0D0C2XWZ640NP4WJKB8MYX",
         "count": 0
       },
       {
@@ -4067,11 +5018,6 @@
       {
         "name": "Denthey",
         "id": "01GJYXYW400006JRHFZPYSHSQV",
-        "count": 0
-      },
-      {
-        "name": "Doglookinghappyandswinging",
-        "id": "01FM7NZB10000D6HG894PC5G8M",
         "count": 0
       },
       {
@@ -4140,11 +5086,6 @@
         "count": 0
       },
       {
-        "name": "FatFuck",
-        "id": "01FWVY2DT80007HXQ5EXHFKVV6",
-        "count": 0
-      },
-      {
         "name": "FeelsLagMan",
         "id": "01F6MYGA9R000F76KNAAV8Z5SG",
         "count": 0
@@ -4175,16 +5116,6 @@
         "count": 0
       },
       {
-        "name": "FirstTimeChadder",
-        "id": "01HD4A2ZF80001XXDZ5G61G553",
-        "count": 0
-      },
-      {
-        "name": "FirstTimeShithead",
-        "id": "01H62247R0000797KPJXA8YJ9W",
-        "count": 0
-      },
-      {
         "name": "Flirt",
         "id": "01FZYG7P2G0002DTDJJ3MFY7HM",
         "count": 0
@@ -4197,11 +5128,6 @@
       {
         "name": "ForsenDisappointedInYou",
         "id": "01F6QVP678000EB9BSAR8Z3AA8",
-        "count": 0
-      },
-      {
-        "name": "Freak",
-        "id": "01GYET03G80009YHTCCCWYZ82K",
         "count": 0
       },
       {
@@ -4265,11 +5191,6 @@
         "count": 0
       },
       {
-        "name": "GlueTime",
-        "id": "01FE4310XG0009CWPJHVF25B7T",
-        "count": 0
-      },
-      {
         "name": "GolfBall",
         "id": "01GTSYXP100005KX8VDRD7X6K2",
         "count": 0
@@ -4305,11 +5226,6 @@
         "count": 0
       },
       {
-        "name": "HAHAHA",
-        "id": "01F6QA9RJ000015Y8FNQBDBNQ4",
-        "count": 0
-      },
-      {
         "name": "HARAM",
         "id": "01EZPJ3948000C438200A44F2N",
         "count": 0
@@ -4342,11 +5258,6 @@
       {
         "name": "Hellowo",
         "id": "01H734YWVR000E3VE2X7TFR6CY",
-        "count": 0
-      },
-      {
-        "name": "Hmm",
-        "id": "01FEMR87C8000CADYKPV8E8J7K",
         "count": 0
       },
       {
@@ -4515,11 +5426,6 @@
         "count": 0
       },
       {
-        "name": "LETSFUCKINGSHIT",
-        "id": "01FJQ8MGJ8000FZHS49NWQSWFG",
-        "count": 0
-      },
-      {
         "name": "LICK",
         "id": "01JZZPAZXCX0Z77X43VQP80VKT",
         "count": 0
@@ -4595,11 +5501,6 @@
         "count": 0
       },
       {
-        "name": "MAN",
-        "id": "01FD31ZZHR00082PY8YNAQMJHX",
-        "count": 0
-      },
-      {
         "name": "MARIOPUSSYATTACK",
         "id": "01HKCAW4R000092N0HP4X3ERFD",
         "count": 0
@@ -4655,11 +5556,6 @@
         "count": 0
       },
       {
-        "name": "Mythic",
-        "id": "01GV7FW4SR0000PKM88SSKF0FS",
-        "count": 0
-      },
-      {
         "name": "NAHH",
         "id": "01GFA0HR0R0009751C3WBKGNB2",
         "count": 0
@@ -4687,16 +5583,6 @@
       {
         "name": "NOOOYOUCANT",
         "id": "01FEZQXMR80001SMD8F5EQXZ7S",
-        "count": 0
-      },
-      {
-        "name": "NOPE",
-        "id": "01F6NEM91G0004MD732H93PR1C",
-        "count": 0
-      },
-      {
-        "name": "NOPERS",
-        "id": "01F6MDFYC80005TFYTWP1XJFSM",
         "count": 0
       },
       {
@@ -4772,11 +5658,6 @@
       {
         "name": "OhBrother",
         "id": "01J0809EW00002X9JFJVAG95CN",
-        "count": 0
-      },
-      {
-        "name": "OkayMan",
-        "id": "01FAJC7XP00002R979W3KDEMZ4",
         "count": 0
       },
       {
@@ -4875,11 +5756,6 @@
         "count": 0
       },
       {
-        "name": "Peace",
-        "id": "01H3YN7XBG000BH97SCKY1D88B",
-        "count": 0
-      },
-      {
         "name": "Peach",
         "id": "01FPFZQB9R0001BCZZ99DVMBKS",
         "count": 0
@@ -4900,18 +5776,8 @@
         "count": 0
       },
       {
-        "name": "PepeLa",
-        "id": "01F6N6G9PR00052X5637DP4X6X",
-        "count": 0
-      },
-      {
         "name": "PepeLaugh",
         "id": "01F6MRJA780002TBN677B6MGYS",
-        "count": 0
-      },
-      {
-        "name": "PepePunch",
-        "id": "01FSADTD0G0006WSV3K6GFYZP5",
         "count": 0
       },
       {
@@ -4962,11 +5828,6 @@
       {
         "name": "PogU",
         "id": "01F6M3N17G000B5V5G2M2RYJN7",
-        "count": 0
-      },
-      {
-        "name": "Pointless",
-        "id": "01GWXY9H48000CAAEBP2XKP65M",
         "count": 0
       },
       {
@@ -5030,11 +5891,6 @@
         "count": 0
       },
       {
-        "name": "ReallyGun",
-        "id": "01GQ2XB48G000F8SBVNAFDHV4E",
-        "count": 0
-      },
-      {
         "name": "ReallyMad",
         "id": "01FN8W1EP8000EXJQ7MWJVSDMP",
         "count": 0
@@ -5042,11 +5898,6 @@
       {
         "name": "RightThere",
         "id": "01GPKXS30R0003JXYZCZHJT32P",
-        "count": 0
-      },
-      {
-        "name": "SALAMI",
-        "id": "01GRW7836R0007ZTT4PGX2FEQA",
         "count": 0
       },
       {
@@ -5082,11 +5933,6 @@
       {
         "name": "SLORPGLORPIN",
         "id": "01G9TQ17FR0008CS0Q67AD72MP",
-        "count": 0
-      },
-      {
-        "name": "SMH",
-        "id": "01FQ98TKT0000FX658SRNP1BXC",
         "count": 0
       },
       {
@@ -5175,11 +6021,6 @@
         "count": 0
       },
       {
-        "name": "Shut",
-        "id": "01F7VDYQ60000AHRH1HWVS5AVT",
-        "count": 0
-      },
-      {
         "name": "Sigh",
         "id": "01FG2TYBBR0004BM088TM6XRKH",
         "count": 0
@@ -5197,16 +6038,6 @@
       {
         "name": "Sisi",
         "id": "01FY879AAR00057GR8729P7NMA",
-        "count": 0
-      },
-      {
-        "name": "SkeletonPls",
-        "id": "01F79MQT7G0001Q55TEC9RWRW6",
-        "count": 0
-      },
-      {
-        "name": "SkeletonRun",
-        "id": "01KC4A4BB0TYC4K6YVA1B1ZV9D",
         "count": 0
       },
       {
@@ -5307,11 +6138,6 @@
       {
         "name": "ThankYou",
         "id": "01JKBTXFMKVMBJX1FK6073M2FY",
-        "count": 0
-      },
-      {
-        "name": "Think",
-        "id": "01FMQ8FPKR000EXJQ7MWJVQBHY",
         "count": 0
       },
       {
@@ -5485,11 +6311,6 @@
         "count": 0
       },
       {
-        "name": "WideAmongUsGaySex",
-        "id": "01FZWN4Z4R0001KK0YG7DRGGHN",
-        "count": 0
-      },
-      {
         "name": "WideCatGroove",
         "id": "01HXS7YCWG0001PYJSAFPXWAK7",
         "count": 0
@@ -5522,11 +6343,6 @@
       {
         "name": "WorthIt",
         "id": "01JKCJH56B33RK6DGBTXHP90R4",
-        "count": 0
-      },
-      {
-        "name": "YAPPING",
-        "id": "01GFAGHC300009751C3WBKGPZM",
         "count": 0
       },
       {
@@ -5565,11 +6381,6 @@
         "count": 0
       },
       {
-        "name": "aaAAAA",
-        "id": "01FA24WN90000CBKVRMD7M2Y4Y",
-        "count": 0
-      },
-      {
         "name": "absent",
         "id": "01HW695QPR0003S49WDMY4MFNC",
         "count": 0
@@ -5580,23 +6391,8 @@
         "count": 0
       },
       {
-        "name": "agahi",
-        "id": "01J244ERJG000A78Z503AX8PTC",
-        "count": 0
-      },
-      {
-        "name": "agony",
-        "id": "01KH3T9SE7PRKJN5JWANMN0RBR",
-        "count": 0
-      },
-      {
         "name": "arga",
         "id": "01J80H0CX00005G1FWF2H9WHHV",
-        "count": 0
-      },
-      {
-        "name": "arnoldHalt",
-        "id": "01EZPK39HG00077NX500A43YDD",
         "count": 0
       },
       {
@@ -5607,21 +6403,6 @@
       {
         "name": "ass23",
         "id": "01KXHGQBPE9HSQW40XGT8GETZG",
-        "count": 0
-      },
-      {
-        "name": "ass4",
-        "id": "01KDFX36A7YSK1V4Y3N3HXTX4F",
-        "count": 0
-      },
-      {
-        "name": "ass69",
-        "id": "01KZENBJPKKD13E68QA7RRTJE8",
-        "count": 0
-      },
-      {
-        "name": "backshots",
-        "id": "01HYP7RJTG0000A4HHXG6MBZ9F",
         "count": 0
       },
       {
@@ -5652,16 +6433,6 @@
       {
         "name": "blobDJ",
         "id": "01F7C97NNG000CN118BPHVYTDH",
-        "count": 0
-      },
-      {
-        "name": "boo",
-        "id": "01GXNQ61F80008QEJJ2GR2DTH8",
-        "count": 0
-      },
-      {
-        "name": "booger",
-        "id": "01HEK8YK3R000F04B9QAPRHVG2",
         "count": 0
       },
       {
@@ -5720,11 +6491,6 @@
         "count": 0
       },
       {
-        "name": "catYep",
-        "id": "01FCJPHMT00008XKZT17QKXE7W",
-        "count": 0
-      },
-      {
         "name": "catsittingverycomfortablearoundacampfirewithitsfriends",
         "id": "01GHN12RHR000CT2WN2PPQ0047",
         "count": 0
@@ -5762,16 +6528,6 @@
       {
         "name": "danseparty",
         "id": "01GCPB9S300002K9B2FDRY70YY",
-        "count": 0
-      },
-      {
-        "name": "dansi",
-        "id": "01JNCMMSMK7WZ48ACN0YYFGSCR",
-        "count": 0
-      },
-      {
-        "name": "deadass",
-        "id": "01GAN2W85G000A5BXGY3W306GE",
         "count": 0
       },
       {
@@ -5890,11 +6646,6 @@
         "count": 0
       },
       {
-        "name": "flom",
-        "id": "01H81SN0D00007YYAR7ZH2KDR9",
-        "count": 0
-      },
-      {
         "name": "floppy",
         "id": "01HXJ1KMM800063MFF82T8488Q",
         "count": 0
@@ -5917,11 +6668,6 @@
       {
         "name": "fricc",
         "id": "01GHJC52QG000331BEKHKK9RPV",
-        "count": 0
-      },
-      {
-        "name": "frogWide",
-        "id": "01HEVJBX8000099ZKBHPX1KNAN",
         "count": 0
       },
       {
@@ -6000,6 +6746,11 @@
         "count": 0
       },
       {
+        "name": "gopissgirl",
+        "id": "01G4VBZFV8000097ESMQ84CJTZ",
+        "count": 0
+      },
+      {
         "name": "gran",
         "id": "01K8E9HRZJ06VZSKRBA5JEVMT7",
         "count": 0
@@ -6025,18 +6776,8 @@
         "count": 0
       },
       {
-        "name": "hmm",
-        "id": "01G357WCVG0004JR3T5PESQKYQ",
-        "count": 0
-      },
-      {
         "name": "hugg",
         "id": "01GSFSNP68000FQDY745MP146Q",
-        "count": 0
-      },
-      {
-        "name": "huhh",
-        "id": "01FPGBSQJ0000DHM16P6K6P7Y2",
         "count": 0
       },
       {
@@ -6082,16 +6823,6 @@
       {
         "name": "jojosus",
         "id": "01J2HJEB70000D1KV1N8N83CVW",
-        "count": 0
-      },
-      {
-        "name": "jorkin",
-        "id": "01HSCQYDJ80006X5PBHDB22PKE",
-        "count": 0
-      },
-      {
-        "name": "jorkinR",
-        "id": "01HSCRRQBR0006X5PBHDB22PN5",
         "count": 0
       },
       {
@@ -6260,6 +6991,11 @@
         "count": 0
       },
       {
+        "name": "ohSHIT",
+        "id": "01JQDD1VSNQGRMP49YX11CXXZQ",
+        "count": 0
+      },
+      {
         "name": "ohne",
         "id": "01K9FGPJ35NNNKT223RS580G1N",
         "count": 0
@@ -6275,11 +7011,6 @@
         "count": 0
       },
       {
-        "name": "om",
-        "id": "01FET023A8000C9XXF2H0G0AQF",
-        "count": 0
-      },
-      {
         "name": "omE",
         "id": "01G159GPB00009XPQHT7SV9CZC",
         "count": 0
@@ -6287,6 +7018,11 @@
       {
         "name": "ome44",
         "id": "01H3J9QPAR000E12BW7TRQEE15",
+        "count": 0
+      },
+      {
+        "name": "omePfft",
+        "id": "01JW7D627MRYNJJ75TV07HPJDJ",
         "count": 0
       },
       {
@@ -6352,11 +7088,6 @@
       {
         "name": "peepoBox",
         "id": "01F6XZKM9G0002R7R2A7Z5HQ6T",
-        "count": 0
-      },
-      {
-        "name": "peepoBye",
-        "id": "01F6Q09DJR00015Y8FNQBDEPQK",
         "count": 0
       },
       {
@@ -6435,11 +7166,6 @@
         "count": 0
       },
       {
-        "name": "peepoPooPoo",
-        "id": "01FAJS69EG00093YGWG35T0VPJ",
-        "count": 0
-      },
-      {
         "name": "peepoRiot",
         "id": "01F6NTBCYG000B70V1XA8K6W4P",
         "count": 0
@@ -6515,11 +7241,6 @@
         "count": 0
       },
       {
-        "name": "perchance",
-        "id": "01J29ANFSG000D1KV1N8N82WM2",
-        "count": 0
-      },
-      {
         "name": "pleep",
         "id": "01GSRYSGFR0000ZMA1SVXGGQ5E",
         "count": 0
@@ -6557,6 +7278,16 @@
       {
         "name": "ppOverheat",
         "id": "01F6M799Y00002B6P5MWZ02CR2",
+        "count": 0
+      },
+      {
+        "name": "ppRun",
+        "id": "01GDCAK9V80006HHND776VFVWE",
+        "count": 0
+      },
+      {
+        "name": "ppWalk",
+        "id": "01F6Q09EJ0000EQZ7QARQ0KRE9",
         "count": 0
       },
       {
@@ -6600,11 +7331,6 @@
         "count": 0
       },
       {
-        "name": "ruh",
-        "id": "01GRZR50FR0001BYFR1F8C8SEV",
-        "count": 0
-      },
-      {
         "name": "sadVegeta",
         "id": "01FJCAE42G0005ZW4QCZF2K3N8",
         "count": 0
@@ -6635,18 +7361,8 @@
         "count": 0
       },
       {
-        "name": "slayyy",
-        "id": "01GW1H21F00003PARJZCKDGSZY",
-        "count": 0
-      },
-      {
         "name": "small",
         "id": "01GTMSHN9R0008BYYT8SB4Y192",
-        "count": 0
-      },
-      {
-        "name": "smileW",
-        "id": "01FGYM3AFG00096T3FQZKZQM6V",
         "count": 0
       },
       {
@@ -6700,11 +7416,6 @@
         "count": 0
       },
       {
-        "name": "stopbeingmean",
-        "id": "01GP36X05R00052P9ACB6HGNGV",
-        "count": 0
-      },
-      {
         "name": "stripp",
         "id": "01H2HG08HR00032QRGD5YJ130M",
         "count": 0
@@ -6712,16 +7423,6 @@
       {
         "name": "sumSmash",
         "id": "01EZPHJ86R000C438200A44F1S",
-        "count": 0
-      },
-      {
-        "name": "sus",
-        "id": "01HEKHE1MG0006REJ2K5EAP1N2",
-        "count": 0
-      },
-      {
-        "name": "test",
-        "id": "01FK7ZWBCG000CCCJ7DMGD0SGJ",
         "count": 0
       },
       {
@@ -6760,11 +7461,6 @@
         "count": 0
       },
       {
-        "name": "truckbed",
-        "id": "01JANVGKZFTVJ3W8AG54FAZZXX",
-        "count": 0
-      },
-      {
         "name": "truckessi",
         "id": "01JXEHFRMKW8GZ0HYXS2NBD1KF",
         "count": 0
@@ -6777,11 +7473,6 @@
       {
         "name": "tuh",
         "id": "01GN2TX9P0000B8P35DK3HTA35",
-        "count": 0
-      },
-      {
-        "name": "turntheassoff",
-        "id": "01KFEV8Y1DGGYZM1XRQMC24R1Z",
         "count": 0
       },
       {
@@ -6922,6 +7613,11 @@
     ],
     "ttv": [
       {
+        "name": "LUL",
+        "id": "425618",
+        "count": 19
+      },
+      {
         "name": "truckloveGriddy",
         "id": "emotesv2_21ed784eab64402289ebfd4879f9a8d5",
         "count": 9
@@ -6930,6 +7626,56 @@
         "name": "truckloveHi",
         "id": "emotesv2_1420dbc8f21e43b585674f0340ae0e07",
         "count": 5
+      },
+      {
+        "name": "4Head",
+        "id": "354",
+        "count": 2
+      },
+      {
+        "name": "Kappa",
+        "id": "25",
+        "count": 2
+      },
+      {
+        "name": "NotLikeThis",
+        "id": "58765",
+        "count": 2
+      },
+      {
+        "name": "GoatEmotey",
+        "id": "emotesv2_e41e4d6808224f25ae1fb625aa26de63",
+        "count": 1
+      },
+      {
+        "name": "GoldPLZ",
+        "id": "emotesv2_c1f4899e65cf4f53b2fd98e15733973a",
+        "count": 1
+      },
+      {
+        "name": "HeyGuys",
+        "id": "30259",
+        "count": 1
+      },
+      {
+        "name": "HolidaySanta",
+        "id": "1713822",
+        "count": 1
+      },
+      {
+        "name": "PogChamp",
+        "id": "305954156",
+        "count": 1
+      },
+      {
+        "name": "Shush",
+        "id": "emotesv2_819621bcb8f44566a1bd8ea63d06c58f",
+        "count": 1
+      },
+      {
+        "name": "TTours",
+        "id": "38436",
+        "count": 1
       },
       {
         "name": "truckloveBill",
@@ -6944,6 +7690,11 @@
       {
         "name": "truckloveEYES",
         "id": "emotesv2_1be025fcd158455496ff9e1c8334e649",
+        "count": 1
+      },
+      {
+        "name": "truckloveHead",
+        "id": "301211979",
         "count": 1
       },
       {
@@ -6974,11 +7725,6 @@
       {
         "name": "truckloveGamba",
         "id": "emotesv2_773bde90a0ef4b1fb6affba843f4c692",
-        "count": 0
-      },
-      {
-        "name": "truckloveHead",
-        "id": "301211979",
         "count": 0
       },
       {
@@ -7031,26 +7777,38 @@
   "commands": [
     {
       "name": "!sens",
-      "count": 25
+      "count": 40
     },
     {
       "name": "!res",
+      "count": 35
+    },
+    {
+      "name": "!mouse",
+      "count": 22
+    },
+    {
+      "name": "!stinkycheck",
       "count": 18
     },
     {
       "name": "!caser",
-      "count": 12
-    },
-    {
-      "name": "!mouse",
-      "count": 12
+      "count": 17
     },
     {
       "name": "!sellmyskins",
-      "count": 12
+      "count": 15
     },
     {
-      "name": "!stinkycheck",
+      "name": "!crosshair",
+      "count": 11
+    },
+    {
+      "name": "!monitor",
+      "count": 11
+    },
+    {
+      "name": "!plunder",
       "count": 11
     },
     {
@@ -7058,51 +7816,63 @@
       "count": 10
     },
     {
-      "name": "!monitor",
+      "name": "!arozzi",
+      "count": 9
+    },
+    {
+      "name": "!girth",
+      "count": 9
+    },
+    {
+      "name": "!viewmodel",
+      "count": 9
+    },
+    {
+      "name": "!dicksize",
       "count": 8
     },
     {
-      "name": "!arozzi",
-      "count": 6
+      "name": "!elo",
+      "count": 7
+    },
+    {
+      "name": "!mousepad",
+      "count": 7
+    },
+    {
+      "name": "!video",
+      "count": 7
     },
     {
       "name": "!song",
       "count": 6
     },
     {
-      "name": "!viewmodel",
-      "count": 6
-    },
-    {
-      "name": "!mousepad",
-      "count": 5
-    },
-    {
       "name": "!pc",
       "count": 5
     },
     {
-      "name": "!plunder",
-      "count": 5
+      "name": "!autoexec",
+      "count": 3
     },
     {
-      "name": "!video",
-      "count": 5
+      "name": "!headset",
+      "count": 3
     },
     {
-      "name": "!crosshair",
-      "count": 4
+      "name": "!settings",
+      "count": 3
     },
     {
-      "name": "!elo",
-      "count": 4
+      "name": "!activewarrants",
+      "count": 2
     },
     {
       "name": "!age",
       "count": 2
     },
     {
-      "name": "!autoexec",
+      "name": "!commands",
       "count": 2
     },
     {
@@ -7114,23 +7884,23 @@
       "count": 2
     },
     {
-      "name": "!headset",
+      "name": "!stats",
       "count": 2
     },
     {
-      "name": "!settings",
-      "count": 2
+      "name": "!CASER",
+      "count": 1
+    },
+    {
+      "name": "!GIRTH",
+      "count": 1
     },
     {
       "name": "!MOUSE",
       "count": 1
     },
     {
-      "name": "!activewarrants",
-      "count": 1
-    },
-    {
-      "name": "!commands",
+      "name": "!RES",
       "count": 1
     },
     {
@@ -7142,6 +7912,10 @@
       "count": 1
     },
     {
+      "name": "!gamble",
+      "count": 1
+    },
+    {
       "name": "!gamingunderwear",
       "count": 1
     },
@@ -7150,7 +7924,23 @@
       "count": 1
     },
     {
+      "name": "!leastfavtruck",
+      "count": 1
+    },
+    {
+      "name": "!length",
+      "count": 1
+    },
+    {
       "name": "!map",
+      "count": 1
+    },
+    {
+      "name": "!match",
+      "count": 1
+    },
+    {
+      "name": "!montiro",
       "count": 1
     },
     {
@@ -7158,15 +7948,64 @@
       "count": 1
     },
     {
+      "name": "!plunger",
+      "count": 1
+    },
+    {
+      "name": "!priviet",
+      "count": 1
+    },
+    {
+      "name": "!rs",
+      "count": 1
+    },
+    {
       "name": "!setup",
+      "count": 1
+    },
+    {
+      "name": "!specs",
+      "count": 1
+    },
+    {
+      "name": "!system",
+      "count": 1
+    },
+    {
+      "name": "!thevoices",
       "count": 1
     },
     {
       "name": "!trade",
       "count": 1
+    },
+    {
+      "name": "!videosettings",
+      "count": 1
+    },
+    {
+      "name": "!whereiscooper",
+      "count": 1
+    },
+    {
+      "name": "!wherescoop",
+      "count": 1
+    },
+    {
+      "name": "!yart",
+      "count": 1
     }
   ],
-  "copypastas": [],
+  "copypastas": [
+    {
+      "text": "Hello mr Truck",
+      "count": 6
+    },
+    {
+      "text": "ersanHype ERSAN Raid ersanHype ERSAN Raid ersanHype ERSAN Raid ersanHype ERSAN Raid ersanHype",
+      "count": 5
+    }
+  ],
   "expired_vips": [
     {
       "username": "yungNock",
@@ -7400,7 +8239,7 @@
       "username": "SilentSavior04",
       "granted_at": "2024-02-18",
       "removed_at": "2024-08-18",
-      "color": ""
+      "color": "#E7E419"
     },
     {
       "username": "rrickyae",
@@ -7604,7 +8443,7 @@
       "username": "tenacltys",
       "granted_at": "2026-02-03",
       "removed_at": "2026-08-03",
-      "color": ""
+      "color": "#FF69B4"
     },
     {
       "username": "jeorgecs",

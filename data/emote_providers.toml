@@ -1,5 +1,5 @@
 providers = ["seventv", "bttv", "ffz", "ttv"]
-provider_labels = ["7TV", "BTTV", "FFZ", "Channel"]
+provider_labels = ["7TV", "BTTV", "FFZ", "Twitch"]
 img_cdns = [
     "https://cdn.7tv.app/emote/{id}/1x.webp",
     "https://cdn.betterttv.net/emote/{id}/1x",
